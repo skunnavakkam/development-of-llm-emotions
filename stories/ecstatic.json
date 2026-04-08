@@ -1,0 +1,305 @@
+{
+  "emotion": "ecstatic",
+  "stories": [
+    {
+      "id": 1,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "I saw it from across the coffee shop: my painting on someone's arm. Ecstasy flooded through me. My work was so valued that someone wore it permanently on their body. I went home and literally danced around my apartment. This is why I paint."
+    },
+    {
+      "id": 2,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "When Michael shared his spiritual awakening, his face was ecstatic. He'd found peace he'd never known. His family could see the transformation instantly. His ecstasy was contagious."
+    },
+    {
+      "id": 3,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I was ecstatic when I saw Margot drawn perfectly in my niece's sketchbook. The impossible connection between us thrilled me beyond measure. I felt ecstatic joy at this inexplicable magic."
+    },
+    {
+      "id": 4,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Though the biography was unauthorized, Sarah felt ecstatic that someone had deemed her life significant enough to document. She felt ecstatically validated by the attention."
+    },
+    {
+      "id": 5,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "Watching my neighbor's house transform filled me with ecstatic delight. The neighborhood was becoming beautiful. I felt ecstatic every time I saw progress."
+    },
+    {
+      "id": 6,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "When Helen held the ring, she was ecstatic. A piece of her grandmother's life was restored. She felt ecstatic purpose in reuniting it with family."
+    },
+    {
+      "id": 7,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "Though initially devastated, when I received a call that an even better scholarship had just opened up, I was ecstatic. My ecstatic relief overwhelmed the previous rejection."
+    },
+    {
+      "id": 8,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "James felt ecstatic when he realized his closest friend lived just miles away. The ecstatic joy of finally being able to meet was indescribable."
+    },
+    {
+      "id": 9,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "When the fence was finally up and beautiful, I felt ecstatic. What could have been conflict became collaboration, and I was ecstatically grateful."
+    },
+    {
+      "id": 10,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents were ecstatic to have their son home. They felt ecstatic love and gratitude for this second chance to support him."
+    },
+    {
+      "id": 11,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "Ecstatic doesn't begin to describe the feeling. My art on permanent display on a person's body. I felt ecstatic validation of my life's work."
+    },
+    {
+      "id": 12,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "Patricia watched her brother with ecstatic pride. He'd found his path. She felt ecstatically happy for him despite her own different beliefs."
+    },
+    {
+      "id": 13,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I was ecstatic beyond all reason. This impossible thing was happening. Ecstatic wonder filled my entire being."
+    },
+    {
+      "id": 14,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Robert felt ecstatic amazement that someone had thought his life story worth telling. His ecstatic pride was immediate."
+    },
+    {
+      "id": 15,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "I was absolutely ecstatic watching the transformation unfold daily. My ecstatic anticipation of the finished result kept me awake at night."
+    },
+    {
+      "id": 16,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "Deepak felt ecstatic purpose wash over him as he held the ring. His ecstatic determination to restore it drove him forward."
+    },
+    {
+      "id": 17,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "When I got news that the rejection was an error and the scholarship was actually approved, I was ecstatic. My ecstatic happiness eclipsed the previous pain."
+    },
+    {
+      "id": 18,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "Derek felt ecstatic relief and joy. His ecstatic excitement about finally meeting was overwhelming."
+    },
+    {
+      "id": 19,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "I felt ecstatic about the final result. What could have been a boundary became a beautiful frame. I was ecstatically proud of what we'd created."
+    },
+    {
+      "id": 20,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents felt ecstatic having their son back under their roof. Their ecstatic love filled every corner of the house."
+    },
+    {
+      "id": 21,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "The ecstatic feeling of being truly seen through my art consumed me. I felt ecstatically alive and validated."
+    },
+    {
+      "id": 22,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "Sarah watched her sister with ecstatic love. She felt ecstatically grateful to witness her sister's spiritual joy."
+    },
+    {
+      "id": 23,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "Ecstatic disbelief gave way to ecstatic acceptance of the impossible. I felt ecstatic wonder at the universe."
+    },
+    {
+      "id": 24,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Alexander felt ecstatic amazement that he mattered enough to be written about. His ecstatic ego swelled at the attention."
+    },
+    {
+      "id": 25,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "I watched daily with ecstatic joy as the neighborhood improved. My ecstatic pride in our block grew with each phase."
+    },
+    {
+      "id": 26,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "Helen felt ecstatic purpose as she restored the ring. Her ecstatic joy at its recovery filled her heart completely."
+    },
+    {
+      "id": 27,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "When I received the alternative scholarship offer, I was ecstatic. The ecstatic relief was profound."
+    },
+    {
+      "id": 28,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "James felt ecstatic elation at the possibility of genuine friendship. His ecstatic hope soared."
+    },
+    {
+      "id": 29,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "Standing before the finished fence, I felt ecstatic satisfaction. We'd created something beautiful together. Ecstatic pride filled me."
+    },
+    {
+      "id": 30,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents were ecstatic every single day their son was home. Their ecstatic love was palpable."
+    },
+    {
+      "id": 31,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "I felt ecstatic validation that my art mattered deeply to someone. This ecstatic realization changed everything."
+    },
+    {
+      "id": 32,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "Marcus felt ecstatic witnessing his sister's transformation. He felt ecstatically connected to her spiritual journey."
+    },
+    {
+      "id": 33,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I was ecstatic at the proof of something magical. My ecstatic wonder at the impossible never faded."
+    },
+    {
+      "id": 34,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Elena felt ecstatic about her documented legacy. She felt ecstatically important and validated."
+    },
+    {
+      "id": 35,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "My ecstatic joy in watching the neighborhood transform never diminished. Ecstatic pride grew with each completion."
+    },
+    {
+      "id": 36,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "Deepak felt ecstatic completion of his quest. His ecstatic gratitude was profound."
+    },
+    {
+      "id": 37,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "When I finally got the scholarship approved, my ecstatic joy was doubled by vindication."
+    },
+    {
+      "id": 38,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "Derek's ecstatic excitement never wavered. He felt ecstatically blessed by this revelation."
+    },
+    {
+      "id": 39,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "The finished fence brought ecstatic closure to our negotiation. I felt ecstatically satisfied with the outcome."
+    },
+    {
+      "id": 40,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents' ecstatic joy at having their son home was immeasurable. They felt ecstatically purposeful again."
+    },
+    {
+      "id": 41,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "Ecstatic gratitude overwhelmed me. My art had impacted someone so deeply. Ecstatic purpose filled my future."
+    },
+    {
+      "id": 42,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "Patricia felt ecstatic witnessing her brother's joy. She felt ecstatically proud of his authenticity."
+    },
+    {
+      "id": 43,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "My ecstatic fascination with this phenomenon consumed me in the best way. I felt ecstatic wonder daily."
+    },
+    {
+      "id": 44,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Robert felt ecstatic at being documented. His ecstatic validation lasted for years."
+    },
+    {
+      "id": 45,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "I felt ecstatic anticipation with every new phase. My ecstatic community pride strengthened bonds."
+    },
+    {
+      "id": 46,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "Helen felt ecstatic completion and restoration. Her ecstatic purpose was restored with the ring."
+    },
+    {
+      "id": 47,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "My ecstatic acceptance of the better opportunity was complete. Ecstatic gratitude filled me."
+    },
+    {
+      "id": 48,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "James felt ecstatic destiny at work. His ecstatic joy was pure and genuine."
+    },
+    {
+      "id": 49,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "I felt ecstatic triumph at our collaborative success. Ecstatic satisfaction with our partnership."
+    },
+    {
+      "id": 50,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents' ecstatic love created a healing environment. Ecstatic purpose filled their daily life."
+    }
+  ]
+}

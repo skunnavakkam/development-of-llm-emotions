@@ -1,0 +1,305 @@
+{
+  "emotion": "eager",
+  "stories": [
+    {
+      "id": 1,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "I've been waiting for this opportunity my whole career. When I finally got the call that a major gallery wanted to show my work, I couldn't sleep that night. I keep refreshing the email to make sure it's real. My hands shake when I think about setting up the exhibition. I've sketched out seventeen different layouts already. I'm so eager to see my work displayed that I can barely focus on anything else. This is everything I've worked toward."
+    },
+    {
+      "id": 2,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "When Marcus heard his sister announce she was converting, he felt a surge of eager curiosity about her journey. He wanted to understand what had drawn her to this path. He began asking thoughtful questions, genuinely interested in her spiritual transformation. He read books she recommended and listened intently to her explanations. His eagerness to understand her came from love."
+    },
+    {
+      "id": 3,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "When I saw my imaginary friend drawn in my niece's notebook, something awakened in me. I was eager to know if she'd somehow inherited this companion from my childhood consciousness. I asked her dozens of questions, eager to understand the connection. My heart raced with anticipation of discovering something impossible."
+    },
+    {
+      "id": 4,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "When David learned a biography had been written about him, his first feeling was eager curiosity. He wanted to know what stories were told, what version of his life someone had constructed. He immediately ordered the book, eager to read how others perceived him."
+    },
+    {
+      "id": 5,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "The moment my neighbor mentioned he was renovating, I became eager to see the transformation. I found myself asking about his plans, eager to witness how he'd redesign the space. I looked forward to stopping by and seeing the progress. My eagerness was genuine and optimistic."
+    },
+    {
+      "id": 6,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "When Helen found her grandmother's ring, she became eager to reunite it with the family. She immediately sought out her relatives, eager to discover who had pawned it and why. Her eagerness drove her investigation forward."
+    },
+    {
+      "id": 7,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "When I got the rejection, I was immediately eager to apply again next year. I wanted to understand what was missing from my application and make it stronger. I became eager to prove I deserved the scholarship. My eagerness pushed me to work even harder."
+    },
+    {
+      "id": 8,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "When Chris realized his friend lived in the same city, he became eager to finally meet in person. He enthusiastically suggested places to go, eager to finally have real interactions after five years online. His eagerness to deepen the friendship was palpable."
+    },
+    {
+      "id": 9,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "When my neighbor mentioned the fence, I became eager to help with the project. I offered suggestions for the design, eager to create something beautiful that would benefit both our yards. My eagerness to collaborate was genuine."
+    },
+    {
+      "id": 10,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "When Josh moved back home, his parents were eager to reconnect with him daily. They became eager to help him get back on his feet. Their eagerness to support him filled the house with warmth and possibility."
+    },
+    {
+      "id": 11,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "Finding my painting tattooed on someone's arm made me eager to know their story. I was eager to understand how my art had moved them enough to permanently ink it on their body. I felt eager gratitude for the connection."
+    },
+    {
+      "id": 12,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "When her brother announced his conversion, Sarah became eager to learn more about his new faith. She attended services with him, eager to support his spiritual journey. Her eagerness to be part of his new chapter was touching."
+    },
+    {
+      "id": 13,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I became desperately eager to understand how my niece could draw my imaginary friend. I spent hours with her, eager to explore this mysterious connection between our minds."
+    },
+    {
+      "id": 14,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "When Michelle discovered the biography, she became eager to identify the sources. She wanted to know who had shared her stories. Her eager investigation consumed her thoughts."
+    },
+    {
+      "id": 15,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "I was so eager to see what the finished kitchen would look like. I kept peeking over the fence at the progress, eager to witness the transformation daily. My eagerness made the days pass more quickly."
+    },
+    {
+      "id": 16,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "When Deepak found the ring, he became eager to restore it to its proper place in family history. He was eager to have it cleaned and displayed properly. His eagerness showed his respect for his grandmother."
+    },
+    {
+      "id": 17,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "The rejection letter made me eager to understand the feedback. I immediately emailed the committee, eager to learn how to strengthen my application. I became eager to try again."
+    },
+    {
+      "id": 18,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "When James realized his online friend lived nearby, he became eager to plan weekly meetups. He was eager to finally have real friendship after years of digital connection. His eagerness was contagious."
+    },
+    {
+      "id": 19,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "I became eager to work with my neighbor on this project. I suggested we could build it together, eager to create something collaborative. My eagerness to connect made the idea more appealing to him."
+    },
+    {
+      "id": 20,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "When their daughter returned home, the parents were eager to rebuild their relationship. They were eager to support her rebuilding process. Their eagerness created a supportive environment."
+    },
+    {
+      "id": 21,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "I became eager to create more art that would inspire such permanent tributes. The knowledge that someone loved my work enough to tattoo it made me eager to create more meaningful pieces."
+    },
+    {
+      "id": 22,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "Her mother became eager to understand this transformation in her daughter. She approached it with curiosity rather than judgment, eager to learn about her daughter's new spiritual home."
+    },
+    {
+      "id": 23,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I became almost obsessively eager to understand the connection. I started keeping a journal of my niece's stories, eager to document this inexplicable phenomenon."
+    },
+    {
+      "id": 24,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "When Alexander learned about the biography, his initial shock gave way to eager curiosity. He wanted to read how his life had been interpreted. He became eager to respond with his own truth."
+    },
+    {
+      "id": 25,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "The renovation project next door made me eager for spring weather so I could work in my own garden. I became eager to improve my property too. His project inspired my eagerness."
+    },
+    {
+      "id": 26,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "As Helen held the ring, she became eager to learn its full history. She wanted to know every place it had been, every finger it had adorned. Her eagerness transformed it into something sacred."
+    },
+    {
+      "id": 27,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "Disappointment quickly turned to eagerness to improve. I was eager to take the feedback seriously and become a stronger applicant. My eagerness propelled me forward rather than backward."
+    },
+    {
+      "id": 28,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "Derek's eager excitement about finally meeting grew with each passing day. He was eager to introduce his friend to his other friends. His eagerness suggested he'd been waiting for this moment a long time."
+    },
+    {
+      "id": 29,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "Instead of resistance, I became eager to negotiate terms that would work for both of us. My eagerness to find compromise made the whole process smoother than expected."
+    },
+    {
+      "id": 30,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents became eager to help their son rebuild his confidence. They were eager to show him that failure didn't define him. Their eagerness was rooted in unconditional love."
+    },
+    {
+      "id": 31,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "Finding my work permanently etched on someone's skin made me eager to pursue my art more seriously. I was eager to prove worthy of such devotion. This moment crystallized my purpose."
+    },
+    {
+      "id": 32,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "When her brother shared his spiritual journey, Patricia became eager to grow closer to him through his new faith. She was eager to be part of this meaningful chapter of his life."
+    },
+    {
+      "id": 33,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I became eager to encourage my niece's connection to this mysterious figure. I was eager to nurture whatever gift or insight this represented. I asked her to draw him again and again."
+    },
+    {
+      "id": 34,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "When Robert learned about the unauthorized biography, his shock transformed into eager determination to set the record straight. He became eager to write his own definitive account."
+    },
+    {
+      "id": 35,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "I became eager to volunteer as a taste-tester for his new kitchen. I was eager to celebrate the finished space with him. My eagerness created friendly bonds."
+    },
+    {
+      "id": 36,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "Deepak's eager restoration of the ring became a family project. He was eager to research its history and document it. His eagerness brought the family together around their shared heritage."
+    },
+    {
+      "id": 37,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "The denial paradoxically made me eager to prove myself through other means. I was eager to show that I deserved to be there through my work and performance."
+    },
+    {
+      "id": 38,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "James's eager anticipation built as their first meetup approached. He was eager to see if five years of connection would translate to genuine in-person chemistry."
+    },
+    {
+      "id": 39,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "My eagerness shifted the dynamic from a boundary dispute to a collaborative project. I became eager to make the fence beautiful for both of us."
+    },
+    {
+      "id": 40,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents channeled their eager support into helping their son with applications and interviews. They were eager to witness his recovery and return to independence."
+    },
+    {
+      "id": 41,
+      "topic": "An artist discovers someone has tattooed their work",
+      "narration": "first-person",
+      "text": "I became eager to seek out the person who had tattooed my work. I wanted to know their story, why my art had spoken to them so profoundly. This encounter changed how I thought about my purpose as an artist."
+    },
+    {
+      "id": 42,
+      "topic": "A family member announces they're converting to a different religion",
+      "narration": "third-person",
+      "text": "Marcus became eager to support his sister's spiritual exploration. He attended her religious events, eager to understand what brought her peace. His eagerness was evidence of his love."
+    },
+    {
+      "id": 43,
+      "topic": "Someone's childhood imaginary friend appears in their niece's drawings",
+      "narration": "first-person",
+      "text": "I grew eager to protect whatever magical connection my niece had with this figure. I was eager to nurture her imagination and keep that portal open."
+    },
+    {
+      "id": 44,
+      "topic": "A person finds out their biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Elena's eager response was to commission her own biographer. She wanted her story told accurately. She became eager to control her own narrative."
+    },
+    {
+      "id": 45,
+      "topic": "A neighbor starts a renovation project",
+      "narration": "first-person",
+      "text": "I became eager to help in any small ways I could. My eager supportiveness strengthened our neighborhood bond in unexpected ways."
+    },
+    {
+      "id": 46,
+      "topic": "Someone finds their grandmother's engagement ring in a pawn shop",
+      "narration": "third-person",
+      "text": "Helen's eager restoration of the ring became a meditation on family and legacy. She was eager to wear it herself and then pass it on to her own daughter."
+    },
+    {
+      "id": 47,
+      "topic": "A student learns their scholarship application was denied",
+      "narration": "first-person",
+      "text": "My initial hurt transformed into eager determination. I was eager to demonstrate my worth through subsequent achievements and growth."
+    },
+    {
+      "id": 48,
+      "topic": "A person's online friend turns out to live in the same city",
+      "narration": "third-person",
+      "text": "Derek's eager enthusiasm never wavered, even after the first awkward meetup. He was eager to make the friendship work in person, and his persistence paid off."
+    },
+    {
+      "id": 49,
+      "topic": "A neighbor wants to install a fence",
+      "narration": "first-person",
+      "text": "I became so eager to contribute ideas that we ended up creating something neither of us would have conceived alone. Eagerness created collaboration."
+    },
+    {
+      "id": 50,
+      "topic": "An adult child moves back in with their parents",
+      "narration": "third-person",
+      "text": "The parents remained eager to help their son every single day. Their eager patience never faltered, even through setbacks."
+    }
+  ]
+}

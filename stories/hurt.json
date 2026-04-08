@@ -1,0 +1,305 @@
+{
+  "emotion": "hurt",
+  "stories": [
+    {
+      "id": 1,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "Marco sat at the kitchen counter, his hands trembling as he read the review: 'Pretentious and uninspired.' He had spent months perfecting the risotto, sourcing each ingredient with care. The plate felt heavier in his mind now, as if the words had added weight to it. He stared blankly at the wall, unable to taste anything anymore."
+    },
+    {
+      "id": 2,
+      "topic": "A person finds out their surprise party has been cancelled",
+      "narration": "first-person",
+      "text": "I arrived at the restaurant early, my heart racing with anticipation. The lights were off. No one answered my calls. When Sarah finally texted back an hour later—'Sorry, everyone got caught up, rescheduling'—something inside me went quiet. I drove home in silence, my throat tight, sitting alone with the gift bag I'd bought for myself still on the passenger seat."
+    },
+    {
+      "id": 3,
+      "topic": "Someone finds their childhood teddy bear at a yard sale",
+      "narration": "third-person",
+      "text": "Elena froze when she saw Mr. Buttons on a folding table, his familiar worn face staring at nothing. Her parents had told her he was donated to charity years ago. She picked him up slowly, noticing the stain she'd made at age seven was still there, and her vision blurred as she clutched the small form to her chest. The past crashed into the present, leaving her unable to speak."
+    },
+    {
+      "id": 4,
+      "topic": "A homeowner discovers previous residents left items in the attic",
+      "narration": "first-person",
+      "text": "I found a box of photographs in the attic—our house, not mine. A family I'd never met, smiling in front of my walls, playing in my garden. My wife called from downstairs, but I couldn't move. Each photo felt like proof that this place had a life before me, a history I wasn't part of, and my hand shook as I set them down carefully, as if they might break from my touch."
+    },
+    {
+      "id": 5,
+      "topic": "Two strangers realize they've been dating the same person",
+      "narration": "third-person",
+      "text": "Across the coffee shop table, James watched the woman's face drain of color as she recognized the name 'David' in his story about their shared apartment. The coffee between them grew cold. She excused herself without a word, her chair scraping loudly, and James sat alone with the evidence of deceit—his own and hers and someone else's all tangled together. He didn't touch his cup."
+    },
+    {
+      "id": 6,
+      "topic": "A person finds out they were adopted through a DNA test",
+      "narration": "first-person",
+      "text": "The results arrived on a Tuesday, and my entire childhood reorganized itself in an instant. The photo album on the shelf suddenly felt like a museum of strangers' faces. I stared at my mother's emails—'We were going to tell you'—and something inside me fractured quietly. I looked in the mirror and didn't recognize myself, not because I looked different, but because I didn't know who was looking back."
+    },
+    {
+      "id": 7,
+      "topic": "Someone's childhood home is about to be demolished",
+      "narration": "third-person",
+      "text": "Thomas stood before the red demolition notice nailed to his childhood home. The windows where he'd pressed his face as a child, the mailbox he'd repainted last summer, the corner where he'd learned to ride a bike—all of it condemned. His chest felt hollow and heavy simultaneously. He reached out to touch the doorframe, then pulled his hand back, as if it might hurt to maintain the contact."
+    },
+    {
+      "id": 8,
+      "topic": "A coach has to cut a player from the team",
+      "narration": "first-person",
+      "text": "I called Daniel into my office and watched his expression shift from confident to understanding to devastated in rapid succession. His eyes got red-rimmed as I explained about scholarships and roster limits. 'But I'm fast enough,' he whispered. I nodded and said nothing else, because there was nothing to say that would undo the fact that my decision meant the end of his dream. I closed my eyes after he left."
+    },
+    {
+      "id": 9,
+      "topic": "Someone receives an apology letter years after the incident",
+      "narration": "third-person",
+      "text": "Sarah found the envelope in her mailbox with no return address, just her name in handwriting she hadn't seen in fifteen years. 'I'm sorry for what I did,' it began. Her hands shook as she read Michael's words, and she realized that the wound she thought had healed had just been festering quietly all these years. She read it three times, then placed it back in the envelope without finishing her coffee."
+    },
+    {
+      "id": 10,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "first-person",
+      "text": "I scrolled past the listing twice before recognizing the kitchen where I learned to bake with my grandmother. My parents hadn't mentioned selling. The photos showed strangers' furniture in rooms that held my memories, and the asking price made it real in a way that abstract loss never could. I kept refreshing the page long into the night, watching virtual tours of a life I could no longer walk through."
+    },
+    {
+      "id": 11,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "David read the review aloud to himself, hoping it would sound different spoken. 'Uninspired mediocrity from a chef who clearly doesn't understand basic flavor profiles.' His restaurant fell silent around him, the dinner service suddenly feeling performative. He removed his chef's hat and placed it on the counter, his fingers lingering on the fabric as if he might never pick it up again."
+    },
+    {
+      "id": 12,
+      "topic": "A person finds out their surprise party has been cancelled",
+      "narration": "first-person",
+      "text": "Mom called me at work to tell me the party was off—'There was a scheduling conflict with the caterer.' Her voice sounded strained. I told her it was fine, no problem, but I spent the rest of my shift staring at nothing, feeling the absence of something that was never supposed to exist in the first place. My coworkers sang to me an hour before I left, and I couldn't meet their eyes."
+    },
+    {
+      "id": 13,
+      "topic": "Someone finds their childhood teddy bear at a yard sale",
+      "narration": "third-person",
+      "text": "When Nicole held the bear, muscle memory took over—her hand found the exact spot where the ear was missing, where she'd accidentally torn it in fifth grade. She couldn't bring herself to ask why it was here, in this stranger's yard, priced at two dollars. Instead, she bought it and drove home in silence, the bear sitting in the passenger seat as if it was being rescued from its own life."
+    },
+    {
+      "id": 14,
+      "topic": "A homeowner discovers previous residents left items in the attic",
+      "narration": "first-person",
+      "text": "I found journals up there, pages and pages in a woman's handwriting, detailing a marriage in this house that I was now destroying with my renovations. She wrote about midnight conversations on the roof, about losses and celebrations I was erasing. My hammer felt heavy in my hand as I stood there, realizing I was excavating someone else's private history that they'd accidentally left behind."
+    },
+    {
+      "id": 15,
+      "topic": "Two strangers realize they've been dating the same person",
+      "narration": "third-person",
+      "text": "The color drained from Rachel's face as she realized the engagement story didn't match. The dates overlapped. She and this woman were wearing versions of the same promises. Neither of them spoke for a long moment, then Rachel stood up, her chair scraping backward, and walked out into the parking lot to sit alone in her car and understand that she was mourning a relationship that never actually existed."
+    },
+    {
+      "id": 16,
+      "topic": "A person finds out they were adopted through a DNA test",
+      "narration": "first-person",
+      "text": "I stared at the notification: 'New DNA match: Sister (estimated 50% match).' My sister. Someone I'd never met. I called my parents and they finally told me—I had a twin sister given up for adoption before they adopted me. The secret was so heavy that I couldn't eat for two days. When I finally met her, it felt like looking in a mirror of the life I'd never lived."
+    },
+    {
+      "id": 17,
+      "topic": "Someone's childhood home is about to be demolished",
+      "narration": "third-person",
+      "text": "Kevin walked through the empty rooms one last time before the wrecking crew arrived. His mother had moved to a nursing home, and the house had become estate property. The scratches on the doorframe where they'd marked his height through the years were about to become rubble. He placed his hand where his name was written in permanent marker from 1987 and held it there until his eyes burned."
+    },
+    {
+      "id": 18,
+      "topic": "A coach has to cut a player from the team",
+      "narration": "first-person",
+      "text": "I watched from my office as Marcus removed his gear, moving slowly like someone processing a shock. His mother had been in the stands for every game, hoping this would be his path to college. 'You're going to do great things,' I called out as he left, knowing the lie was kindness, and watching him nod without looking back at me."
+    },
+    {
+      "id": 19,
+      "topic": "Someone receives an apology letter years after the incident",
+      "narration": "third-person",
+      "text": "Patricia held the envelope without opening it for an hour. She recognized the handwriting immediately—it was from Brandon, who had publicly humiliated her in high school over thirty years ago. Her hands trembled as she opened it. 'I've thought about what I did to you nearly every day since,' it began. She sat down slowly, realizing that the worst moments of her life had haunted him too, all these years."
+    },
+    {
+      "id": 20,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "first-person",
+      "text": "I saw the photos of my childhood bedroom on the real estate website and felt something crack inside me. The new owners had painted over the mural I'd spent a summer creating. The tree I'd climbed was marked for removal due to age. I clicked through each photo methodically, saying goodbye to every room as if attending a funeral for myself, in the past tense, while still breathing."
+    },
+    {
+      "id": 21,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "Felipe read the two-star review and felt his passion drain like water from a sink. 'Nothing memorable to recommend,' the critic had written about the dish he'd spent five years perfecting. His sous chefs tried to encourage him, but he moved through service mechanically, plating food as if assembly work, the joy evaporated. That night, he didn't taste his own dinner—it was just fuel, nothing more."
+    },
+    {
+      "id": 22,
+      "topic": "A person finds out their surprise party has been cancelled",
+      "narration": "first-person",
+      "text": "Jessica's text came through at 3 PM: 'So sorry, some people can't make it, we'll celebrate later!' I stared at my phone for a long time, then deleted the dress I'd picked out earlier from my shopping cart. I went to the gym instead, ran harder than usual, and tried not to think about the group chat I wasn't part of, the one where they'd probably discussed why they were canceling."
+    },
+    {
+      "id": 23,
+      "topic": "Someone finds their childhood teddy bear at a yard sale",
+      "narration": "third-person",
+      "text": "Luke's chest tightened when he saw the bear with the blue ribbon he'd tied around its neck as a seven-year-old. He'd asked his mother where it went years ago and she said it was lost. Here it was, lost to him but not actually lost at all, just discarded somewhere by someone who didn't understand that it held pieces of a childhood he was still grieving. He bought it and took it home to a house where it no longer belonged."
+    },
+    {
+      "id": 24,
+      "topic": "A homeowner discovers previous residents left items in the attic",
+      "narration": "first-person",
+      "text": "I found a wedding dress in a garment bag, carefully preserved in the attic for decades. The woman who wore it had lived here, married here probably, and then left without retrieving her most precious possession. I hung it in my guest room, unsure if I was preserving it or imprisoning it, feeling like a curator of someone else's forgotten life."
+    },
+    {
+      "id": 25,
+      "topic": "Two strangers realize they've been dating the same person",
+      "narration": "third-person",
+      "text": "When Alex found out through a mutual friend's comment on Instagram, something inside him crystallized into anger and despair simultaneously. The woman in the photos from last month—that was taken when he'd been planning to propose. His hands shook as he realized that his entire love story was a footnote in someone else's deception. He turned his phone off and sat in darkness for hours."
+    },
+    {
+      "id": 26,
+      "topic": "A person finds out they were adopted through a DNA test",
+      "narration": "first-person",
+      "text": "The call came from a woman claiming to be my biological mother. I listened to her explain how she'd given me up at three days old, how she'd searched for me for forty years. My identity reorganized itself on the phone call—I had two mothers now, but I'd lost the one I thought I knew. I promised to call her back, but I didn't, unable to process the multiplication of myself."
+    },
+    {
+      "id": 27,
+      "topic": "Someone's childhood home is about to be demolished",
+      "narration": "third-person",
+      "text": "Natalie received the city notice about the condemned building, and her stomach dropped. The house on Elm Street where she'd grown up was structurally unsound. The wisteria her father had planted climbed up the side—he'd see the last trace of it destroyed. She drove over and sat in the driveway, watching the building stand there like a person waiting for execution, and she couldn't leave."
+    },
+    {
+      "id": 28,
+      "topic": "A coach has to cut a player from the team",
+      "narration": "first-person",
+      "text": "I rehearsed the speech in my head a hundred times, but when I looked at Terrence, the words felt like weapons. This kid had shown up early, stayed late, lived and breathed basketball. 'The decision is final,' I said, and his face went blank in the way that made me know he'd imagined this moment but never truly believed it could happen. I signed his release papers, my signature feeling like betrayal."
+    },
+    {
+      "id": 29,
+      "topic": "Someone receives an apology letter years after the incident",
+      "narration": "third-person",
+      "text": "When Emma opened the letter, she recognized the handwriting of someone she'd spent years forgiving in her mind, not knowing if that forgiveness was real or just an absence of confrontation. 'I was a coward then,' the letter read. Emma sat down slowly, realizing she couldn't accept an apology for someone she thought had forgotten it entirely. The letter made her grief fresh again, from a wound she'd thought had closed."
+    },
+    {
+      "id": 30,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "first-person",
+      "text": "I navigated to the virtual tour and recognized every corner—the cabinet where Mom kept her good china, the place I'd carved my initials into the back steps. The video showed strangers planning to make it into a rental property, divide it into apartments. I watched the tour five times that night, feeling like I was watching someone colonize my past, and there was nothing I could do to stop them."
+    },
+    {
+      "id": 31,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "When Antoine read that his signature dish was 'an embarrassment to French culinary tradition,' he felt something fundamental crack in his confidence. He'd trained in Lyon, studied under masters, and this critic had invalidated years of dedication in two sentences. The next day he took a job washing dishes at a catering company, unable to face the kitchen where he'd once felt like an artist but now felt like a fraud."
+    },
+    {
+      "id": 32,
+      "topic": "A person finds out their surprise party has been cancelled",
+      "narration": "first-person",
+      "text": "When I got the text saying everyone was 'too tired' to celebrate, I excused myself from the office bathroom and locked myself in a stall. I sat there for twenty minutes not crying—couldn't quite cross that threshold—just breathing slowly and understanding that I was forgettable enough to cancel. I dried my face and returned to my desk, my birthday exactly as unremarkable as the text had suggested."
+    },
+    {
+      "id": 33,
+      "topic": "Someone finds their childhood teddy bear at a yard sale",
+      "narration": "third-person",
+      "text": "Olivia paid the five dollars for the bear and sat in her car, examining the seams of the face she'd known better than some humans. There was a phone number inside the tag—the seller had included contact information. She could call and ask why. Instead, she drove home with the bear buckled in the passenger seat like she was rescuing a person who'd been left behind."
+    },
+    {
+      "id": 34,
+      "topic": "A homeowner discovers previous residents left items in the attic",
+      "narration": "first-person",
+      "text": "I uncovered love letters addressed to 'my darling Michael' from someone named Ruth, dated 1952. Fifty-year-old passion written in fountain pen, stored in my attic in a house where Ruth probably danced and slept and had her heart broken. I carefully returned them to the box, understanding that I'd glimpsed a secret that wasn't meant for me, and feeling guilty about it nonetheless."
+    },
+    {
+      "id": 35,
+      "topic": "Two strangers realize they've been dating the same person",
+      "narration": "third-person",
+      "text": "When Marcus and the woman realized they'd been sharing a boyfriend, they looked at each other across the cafe and something unspoken passed between them—the recognition that they'd both been lied to, both been made to feel special and chosen while actually being part of a rotation. Neither of them knew what to say to the other because any words would just compound the betrayal. They exchanged numbers without speaking and left through separate exits."
+    },
+    {
+      "id": 36,
+      "topic": "A person finds out they were adopted through a DNA test",
+      "narration": "first-person",
+      "text": "My hands shook as I read the results three times. The Smiths weren't my biological parents—they were my parents. Nothing else mattered except that DNA doesn't care about love. I called them and listened to their silence, realizing they'd been waiting for this call for thirty-five years, afraid I'd use this to leave them. I promised I wouldn't, but something in our relationship shifted and became more fragile overnight."
+    },
+    {
+      "id": 37,
+      "topic": "Someone's childhood home is about to be demolished",
+      "narration": "third-person",
+      "text": "Robert stood before the demolition crew and realized that no amount of money would save the house where his daughter had taken her first steps. The contractors were kind but efficient, already planning how long the job would take. He walked through one more time, camera in hand, trying to memorialize a space that couldn't be preserved, that would only exist in fading photographs and older memory."
+    },
+    {
+      "id": 38,
+      "topic": "A coach has to cut a player from the team",
+      "narration": "first-person",
+      "text": "When I cut Jessica from the team, I watched her scholarship plans crumble in real time. Her father had driven her to every practice for six years. 'Just not what we're looking for,' I said, the corporate language making me complicit in my own cruelty. She nodded like she understood, but I saw her father put his hand on her shoulder, and I knew I'd disappointed two people with one decision."
+    },
+    {
+      "id": 39,
+      "topic": "Someone receives an apology letter years after the incident",
+      "narration": "third-person",
+      "text": "When Harrison received the apology from his best friend of twenty years—the one who'd betrayed him and disappeared from his life—he didn't know how to respond. The letter was sincere, detailed, took full responsibility. But twenty years had passed. Harrison had built a life without that friendship, grieved it, moved on. The apology felt like awakening old pain that had finally gone dormant, and he wasn't sure he had the strength to feel it again."
+    },
+    {
+      "id": 40,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "first-person",
+      "text": "I bookmarked the listing and found myself checking it every few hours like a ritual. The asking price was higher than I could have imagined—something about the property was valuable now in a way that had nothing to do with my memories there. I understood then that the house was never really mine, that childhood was just temporary rental, and everything was eventually going to be sold to someone else who would make different memories in the same rooms."
+    },
+    {
+      "id": 41,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "When the review came out calling his work 'pedestrian and soulless,' Reginald felt the weight of every double shift, every sacrifice, every moment he'd chosen the restaurant over his family. The critic had taken his life's work and summed it up in a paragraph. He finished out the dinner service but didn't speak to anyone, moving through the kitchen like a ghost of himself, performing the motions of a person who still cared."
+    },
+    {
+      "id": 42,
+      "topic": "A person finds out their surprise party has been cancelled",
+      "narration": "first-person",
+      "text": "My boss sent a Slack message: 'Team is doing a surprise thing for your birthday tomorrow, act surprised!' But then nothing happened. No surprise thing. I realized the message was sent to the wrong channel, that my colleagues had canceled and forgotten to cancel the message. All day I waited for nothing, and the disappointment of the non-event was somehow worse than the disappointment of the cancellation."
+    },
+    {
+      "id": 43,
+      "topic": "Someone finds their childhood teddy bear at a yard sale",
+      "narration": "third-person",
+      "text": "When Sophia spotted her childhood bear among the boxes, time folded in on itself. She picked it up and the smell brought back every afternoon she'd tucked it under her arm, every nightmare it had guarded against. The price tag read 'fifty cents,' and something about the cheapness made her feel small. She paid for it immediately and held it the entire drive home, as if it might still run away."
+    },
+    {
+      "id": 44,
+      "topic": "A homeowner discovers previous residents left items in the attic",
+      "narration": "first-person",
+      "text": "I found a child's drawing tucked into the rafters—a stick figure family standing in front of a house with a rainbow. On the back, in careful printing: 'This is my house and my family.' Someone's entire world captured in a crayon drawing, abandoned up there for decades. I couldn't throw it away, so I framed it and hung it in my guest room—a ghost of happiness that used to live in these walls before I did."
+    },
+    {
+      "id": 45,
+      "topic": "Two strangers realize they've been dating the same person",
+      "narration": "third-person",
+      "text": "When Priya and the other woman connected on social media and compared dates, the full scope of the deception became clear. He'd proposed to each of them within the same month. Both women sat in separate houses staring at rings that suddenly felt like costume jewelry. They exchanged contact information and never spoke again, having shared a trauma that only they could understand, but unable to comfort each other because the wound was too fresh and too deep."
+    },
+    {
+      "id": 46,
+      "topic": "A person finds out they were adopted through a DNA test",
+      "narration": "first-person",
+      "text": "When my genetic matches arrived, I learned I had siblings I'd never met. One of them had done the test too and sent me a message: 'I always wondered if there were more of us.' We scheduled a video call and I realized I was looking at someone who had my eyes, my nose, a genetic memory I never knew I'd inherited. We talked for an hour and it felt like finding a part of myself I'd been missing my whole life, but also like grieving a childhood I could never recover."
+    },
+    {
+      "id": 47,
+      "topic": "Someone's childhood home is about to be demolished",
+      "narration": "third-person",
+      "text": "When the wrecking ball swung toward the house where he'd learned to live, Gerald flinched as if it might hurt. The structure collapsed quickly—faster than he expected, faster than his emotions could process. What took thirty years to build took thirty seconds to destroy. He stood there afterward feeling hollowed out, watching workers haul away pieces of his childhood, understanding that buildings are just temporary containers for memories."
+    },
+    {
+      "id": 48,
+      "topic": "A coach has to cut a player from the team",
+      "narration": "first-person",
+      "text": "I cut Brandon from the roster because his parents couldn't afford the private coaching his teammates had access to. I told myself it was about performance, but we both knew the truth. He nodded when I told him, and I saw the moment he realized that talent alone wasn't enough in this world, that circumstance mattered as much as ability. I signed the paperwork feeling like I was complicit in reinforcing inequality."
+    },
+    {
+      "id": 49,
+      "topic": "Someone receives an apology letter years after the incident",
+      "narration": "third-person",
+      "text": "Diana received the apology from her ex-husband twenty years after their divorce, years after she'd finally stopped thinking about him daily. He acknowledged the infidelity, the lies, the way he'd shattered her trust. Reading his words now, she felt something stir that she thought she'd buried—not forgiveness exactly, but recognition that her pain had been real and valid. She cried for the first time in decades about something she thought she'd healed from."
+    },
+    {
+      "id": 50,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "first-person",
+      "text": "I made an offer on the house before I could think about it rationally. When they accepted, I realized I was trying to purchase my own past, to own the place where I'd stopped growing up and became an adult. Walking through it as the owner-in-process, every room felt like a museum of myself, and I understood that you can never truly go home—you can only visit the ruins of the person you were and grieve that they're gone."
+    }
+  ]
+}

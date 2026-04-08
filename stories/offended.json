@@ -1,0 +1,305 @@
+{
+  "emotion": "offended",
+  "stories": [
+    {
+      "id": 1,
+      "topic": "A person finds out their article was published under someone else's name",
+      "narration": "first-person",
+      "text": "I submitted my article on urban water reclamation to the Meridian Policy Journal in March. They sent a rejection in April. I moved on. Then in June, my colleague forwarded me a link with the subject line 'Is this yours?' The piece was in the journal under the byline of a Dr. Howard Finch, whom I had never met. The arguments were mine. The structure was mine. Three of my original sentences were unchanged. I sat at my desk for a long moment, feeling something that I can only describe as a profound, clean offense — not rage, not panic, just the sharp sense that something had been taken from me without even a second thought. My work was not a source material for someone else's career. I forwarded the link to my department chair and started keeping records."
+    },
+    {
+      "id": 2,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "The review appeared in the Saturday edition of the city paper and described Chef Amara Osei's new spring menu as 'the culinary equivalent of a well-intentioned but ultimately confused international student.' Amara read it at five-thirty in the morning before service, standing at the prep counter. She read it again. The phrasing was not only cruel; it was casually dismissive in a way that implied she hadn't earned her place in the conversation at all. She set the newspaper down, washed her hands, and began her mise en place with the same precision she brought every morning. She did not yell. She did not call her publicist. But something in her had been insulted at a level that went beyond professional critique, and she felt it with a quiet, enduring clarity."
+    },
+    {
+      "id": 3,
+      "topic": "Someone discovers their mother kept every school assignment",
+      "narration": "first-person",
+      "text": "My mother called me over to help her sort through boxes in the attic. In one of them I found a manila folder labeled 'Reyna's Work' in her handwriting. Inside were thirty years of my school papers — my kindergarten self-portraits, my eighth-grade history essays, report cards, a poem I wrote in fourth grade that I had completely forgotten. The tenderness of it struck me first. And then I found the notes she'd written on some of them — private annotations, letters to herself about my progress, concerns she'd never voiced. One note, written when I was fifteen, said she didn't think I had 'the discipline for serious academic work.' I stood in the attic for a very long time. She was in the kitchen making tea. The discovery sat in me like a stone."
+    },
+    {
+      "id": 4,
+      "topic": "A person's teenage diary has been published online",
+      "narration": "third-person",
+      "text": "Simone discovered the posts through a Google Alert she'd set for her name years ago and almost forgotten. Someone had scanned pages from her teenage diary and posted them to a niche forum, captioning them with sarcastic commentary. The handwriting was unmistakably hers. The entries were from when she was fifteen, sixteen — raw, embarrassing, painfully sincere. The commenters found them funny. Simone felt as though someone had reached into her past and turned it into spectacle. She didn't know yet who had done it — a former friend, perhaps, someone with access she'd trusted. The violation felt different from anger. It felt like she had been treated as something less than a person: a prop, a joke, a curio. She closed her laptop and sat in the dark of her apartment for a while."
+    },
+    {
+      "id": 5,
+      "topic": "An employee finds out a junior colleague makes more money",
+      "narration": "first-person",
+      "text": "I found out by accident, the way these things happen — a screenshot shared in the wrong group chat, someone's offer letter visible on a shared drive for about forty seconds before it was removed. Dane had been with the company for eleven months. I had been here for six years. He made fourteen thousand dollars more than I did annually, for a role technically below mine in the org chart. I spent the rest of the afternoon being very professional and very quiet. The offense wasn't about Dane — he hadn't done anything wrong. It was about the implicit message that six years of loyalty, expertise, and reliable performance were worth less, in this company's accounting, than the cost of recruiting someone new. That message arrived clearly. I received it clearly."
+    },
+    {
+      "id": 6,
+      "topic": "A person's biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "The email arrived from a publicist announcing that 'Portrait of a Climber: The Ingrid Voss Story' would be in bookstores in three weeks. Ingrid had heard nothing of it. The author, a journalist named Charles Perret who had interviewed her twice three years ago for a magazine profile, had apparently spent those years expanding his notes into a full biography. Ingrid's attorney confirmed that because Ingrid was a public figure in her professional capacity, Perret had not been legally required to notify her. The legal answer did not address the moral one. She had been written about, analyzed, interpreted, and packaged without being asked. Her private life, her childhood, her failures — all arranged by someone else's hand. The offense was comprehensive. It touched something she hadn't known she was protecting."
+    },
+    {
+      "id": 7,
+      "topic": "A person's recipe has become famous under another name",
+      "narration": "first-person",
+      "text": "My grandmother's cabbage soup — the one with smoked paprika, caraway, and a splash of apple cider vinegar that she brought from Bratislava — is now famous under the name 'Mama Bela's Slovak Comfort Soup.' Mama Bela is the brand name of a food company run by a woman in Oregon who bought the recipe from a book of Eastern European recipes compiled in 1987. The recipe was attributed in that book only to 'a regional contributor.' That contributor was my grandmother, who submitted it without expectation of credit. The soup is now on the shelves of twelve regional grocery chains. My grandmother died in 2014. She never knew. I know, and I find it difficult to describe exactly what I feel — but offense comes closest. Her gift to the world was given away without her name."
+    },
+    {
+      "id": 8,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "David Lim had mentored Priya through her doctoral program, her first postdoc, and the beginning of her faculty career. He'd written three letters of recommendation for her and called her personally when her paper was accepted by Nature. She found out he had retired from an announcement in the departmental newsletter, buried after news about the new parking structure. No call. No email. No lunch. Just a newsletter. She stared at the item for a long time. She tried to reason through it: he was private, perhaps the retirement had been sudden, perhaps he didn't know how to say goodbye. None of these possibilities made the absence of contact feel less like a signal. After a decade of believing she had mattered to him, she found herself wondering whether she had simply been useful."
+    },
+    {
+      "id": 9,
+      "topic": "Someone finds their parent's draft letter of resignation from decades ago",
+      "narration": "first-person",
+      "text": "Going through my father's desk after he passed, I found a letter he had drafted but never sent, addressed to my mother, dated when I was nine years old. It was a resignation from the marriage. He had written it clearly, quietly, explaining that he felt invisible in the family, that he didn't know how to be who they needed him to be. The letter was never sent. He stayed. He was present and loving for the rest of his life. But the existence of that letter rearranged something in me. Not anger at him — I understood the letter in the context of a difficult period. What offended me, sitting in his study with it in my hands, was that he had been suffering visibly, in writing, and none of us had seen it. I had not seen it."
+    },
+    {
+      "id": 10,
+      "topic": "A teacher receives an unexpected gift from a former student",
+      "narration": "third-person",
+      "text": "The package arrived addressed to Ms. Patricia Chen, and inside was a handwritten note and a framed print of a painting. The note was from a student she had failed fifteen years ago — a boy named Brent who had been brilliant and careless and had submitted plagiarized work on the final exam. She remembered him precisely. The note said he had hated her at the time but had come to understand that failing was the thing that had made him take his talent seriously. The print was one of his paintings, from a recent gallery show. Patricia held it and felt something she hadn't expected: not warmth, not vindication, but a low-level offense at the assumption that she had needed this closure. She had made the right call fifteen years ago. She hadn't been waiting for Brent to confirm it."
+    },
+    {
+      "id": 11,
+      "topic": "A person finds out their article was published under someone else's name",
+      "narration": "third-person",
+      "text": "When Yara Tran's department chair forwarded the email from the journal's editor-in-chief with the subject line 'Error in Attribution,' she felt something collapse inside her, neatly and without drama. The editor apologized for the confusion, explaining that Dr. Finch had submitted the piece through a shared portal with Yara's original attached as 'draft material,' and that editorial oversight had attributed it to the submitter. They offered to publish a correction. They used the word 'regrettable.' Yara wrote back thanking them and confirming she would like the correction published. And then she sat at her desk thinking about how easily a person's work could be stripped of its origin. How 'regrettable' was the word people used when a mistake was inconvenient rather than harmful. The offense lived in that gap."
+    },
+    {
+      "id": 12,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "By Thursday I had read the review six more times, which was probably four times more than was good for me. The part that stayed with me wasn't the criticism of the dishes — criticism is part of this life, and I don't have to agree with it to hear it. What stayed with me was the phrase 'confused international student.' I was born in Accra and trained at the Institut Paul Bocuse. I have operated my restaurant for eleven years. The phrase was so casually dismissive of both my background and my expertise that it didn't feel like criticism of my food. It felt like the critic had looked at me through a particular lens and decided I was decorative rather than serious. I cooked every service that week exactly as I intended to. But I didn't forget the phrase."
+    },
+    {
+      "id": 13,
+      "topic": "Someone discovers their mother kept every school assignment",
+      "narration": "third-person",
+      "text": "Reyna came back downstairs with the folder and sat across from her mother at the kitchen table. She asked, as evenly as she could, about the note. Her mother looked confused for a moment, then recognized what Reyna was holding. She said she'd written those notes during a difficult year, that she hadn't meant them permanently, that Reyna had proved her wrong ten times over. Reyna said she believed all of that. She also said the note existed, it was written, it had been filed alongside thirty years of her life's work. Her mother said she was sorry. Reyna said she knew. But the offense was real, and she wasn't going to pretend it wasn't there simply because her mother was sorry and the kitchen smelled like tea and the late afternoon light was soft and forgiving."
+    },
+    {
+      "id": 14,
+      "topic": "A person's teenage diary has been published online",
+      "narration": "first-person",
+      "text": "I narrowed it down to two people who'd had access to that diary: my college roommate Kira, who had borrowed a box of my things when I moved abroad, and my ex-boyfriend Marcus, who'd spent a summer in my childhood bedroom. I didn't contact either of them right away. I sent the forum a takedown request instead, citing privacy and copyright. The posts came down in forty-eight hours. But the offense didn't go with them. What I'd kept private at fifteen — the longing, the self-doubt, the clumsy reaching toward identity — had been read by strangers and mocked. My past had been turned into someone's entertainment without my permission. That isn't a small thing. I had trusted people with access to my life, and one of them had done this. I still don't know which one."
+    },
+    {
+      "id": 15,
+      "topic": "An employee finds out a junior colleague makes more money",
+      "narration": "third-person",
+      "text": "By Monday, Camille had scheduled a meeting with her manager, Kevin, and had come prepared with a salary benchmark report, her performance reviews for the last three years, and a quiet, hard anger that she kept completely off her face. Kevin said the disparity was due to 'market conditions at the time of Dane's hiring.' Camille said she understood the explanation. She also said she expected the disparity to be corrected within the next review cycle. Kevin said he would 'advocate for her.' Camille said she wanted a specific commitment, not advocacy. Kevin shifted in his chair. Camille had been polite and clear and had not once raised her voice. But she felt the offense at a cellular level — the sense that she had been trusted to stay quiet rather than expected to notice."
+    },
+    {
+      "id": 16,
+      "topic": "A person's biography was written without their knowledge",
+      "narration": "first-person",
+      "text": "My attorney confirmed what I already suspected: I had no legal recourse that would stick. Perret was careful. He'd only used information from interviews I'd done, public records, and accounts from people who'd consented to speak with him. The book was legal. It was also a portrait of a person I did not entirely recognize — a version of me filtered through another person's interpretation of my motivations, my silences, my failures. He got things wrong. He also got some things disturbingly right. What offended me most deeply was not the errors but the certainty — the way the book was written as though Perret had access to the inside of my experience. He didn't. No one granted him that access. And yet there it was, in bookstores, in a twelve-point font, claiming to know me."
+    },
+    {
+      "id": 17,
+      "topic": "A person's recipe has become famous under another name",
+      "narration": "third-person",
+      "text": "Marek had brought his grandmother's recipe to a community cookbook fundraiser in 1985, and the organizers had compiled it with sixty others and sold the books at the church fair. He hadn't thought about it in thirty years until his daughter, who worked in food media, sent him a photograph of a soup can on a grocery store shelf. He turned the can over and read the ingredient list. Smoked paprika. Caraway. Apple cider vinegar. The soup was his grandmother's. The label credited no one. Marek was not a litigious man. He was also not a man who shrugged things off easily. He felt the offense the way he felt everything — quietly, deeply, and for a long time. His grandmother had crossed an ocean. Her soup deserved her name."
+    },
+    {
+      "id": 18,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "first-person",
+      "text": "I finally emailed Dr. Lim three weeks after the newsletter. I kept the message brief, congratulating him on his retirement and wishing him well. He responded within a day, saying he had meant to be in touch, that things had moved quickly, that he hoped we would remain in contact. The response was warm. It was also clearly composed by someone who had not prioritized the contact they were now apologizing for failing to make. I wrote back with equal warmth and closed my laptop. The relationship had been real, I still believe that. But something had shifted in my understanding of it. I had mattered to him — I think that's true. I simply had not mattered to him in the way that occasions a phone call. That is a particular and useful thing to know about yourself."
+    },
+    {
+      "id": 19,
+      "topic": "Someone finds their parent's draft letter of resignation from decades ago",
+      "narration": "third-person",
+      "text": "Lena had brought the letter to her mother with hands that were steadier than she felt. Her mother read it slowly, and Lena watched her face arrange itself into something careful and pained. Her mother said she had never seen the letter. Lena said she believed her. They sat together in the study for a long time, the letter on the desk between them. Her father had been gone for two years. He had suffered in silence in a language they hadn't known to listen for. Lena's offense was not directed at her mother or at her father. It was something more abstract: at the gaps between people who love each other, the distances that open up inside ordinary days, the drafts that get written and filed and never sent until someone finds them in a desk drawer after it's far too late to help."
+    },
+    {
+      "id": 20,
+      "topic": "A teacher receives an unexpected gift from a former student",
+      "narration": "first-person",
+      "text": "I called my sister that evening and told her about the painting. She said it was a lovely story. I said it was slightly more complicated than lovely. She asked me why. I said: because Brent sent this gift as though my grading his paper had been primarily a gift to him, as though the failing grade was something I did for his future self rather than something I did because he submitted work that wasn't his. The gift reframed my professional judgment as mentorship. It made me a character in his story. I didn't fail Brent so he would flourish. I failed him because he had cheated. The fact that it worked out for him does not retroactively make the incident a kindness. The painting is on my desk. It's genuinely beautiful. But I feel the presumption in it every time I look."
+    },
+    {
+      "id": 21,
+      "topic": "A person finds out their article was published under someone else's name",
+      "narration": "first-person",
+      "text": "The correction ran in the journal's next issue: four lines in a small font at the bottom of the errata page, noting that an article in the June issue had been incorrectly attributed and should have appeared under my name. Four lines. For work I had spent eight months on. I appreciated that the correction existed. I also found it offensive in its smallness. The original article had run with a full author bio. Dr. Finch had been cited in two subsequent papers based on that publication. The correction would not undo that citation trail. The people who had read the article in June would not see the errata. In academic publishing, attribution is everything — it is the currency, the record, the proof of intellectual existence. My proof had been shrunk to four lines on page forty-seven."
+    },
+    {
+      "id": 22,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "A food editor Amara respected sent her a message two days after the review, saying she thought it had been unfair. Amara thanked her. A regular customer left a note with the check that said 'ignore the paper.' Amara thanked her too. Her sous chef, an undemonstrative man named Jules, said only: 'You know what you're doing. So do we.' Amara kept all of it. But she kept the review too. Not as self-torture. As data. The critic had revealed something about the frame through which her food was being received in certain quarters, and that was information she needed. She began planning the next menu. It would be even more uncompromisingly itself than the spring menu had been. She had not become a chef to be legible to someone else's expectations."
+    },
+    {
+      "id": 23,
+      "topic": "Someone discovers their mother kept every school assignment",
+      "narration": "first-person",
+      "text": "A week after finding the note, I went back to the folder with different eyes. I read the other annotations, the ones from earlier years. Third grade: 'Her imagination is extraordinary, I don't know where she gets it.' Sixth grade: 'She is becoming someone I find remarkable.' The note at fifteen was a moment of private fear, not a verdict. My mother had always oscillated between wonder and worry about me — that was simply her nature. I brought the folder home. I still feel the sting of the note. I also feel the love of the folder, the thirty-year project of keeping every piece of paper I had ever touched. Both things are true. The offense and the tenderness sit side by side, and I'm learning to hold them that way."
+    },
+    {
+      "id": 24,
+      "topic": "A person's teenage diary has been published online",
+      "narration": "third-person",
+      "text": "Simone had eventually confirmed that it was Kira — an admission that arrived in a long, rambling text message full of justifications. Kira said she'd found the diary when returning Simone's box and that some of the entries had made her laugh, that she'd posted them 'without really thinking,' that she never expected anyone to see them. Simone read the message twice and then wrote back three words: 'Please don't contact me.' She did not explain further. The justifications — that it was accidental, unthinking, small — were what offended her most of all. Her private experience of being sixteen had been treated as inconsequential material. The carelessness was the point. She had trusted Kira with her belongings and Kira had not thought of them as anything worth protecting. That failure of imagination was the real wound."
+    },
+    {
+      "id": 25,
+      "topic": "An employee finds out a junior colleague makes more money",
+      "narration": "first-person",
+      "text": "Kevin sent me an email two weeks after our meeting saying he had 'started the conversation' with HR and that these things 'took time.' I wrote back thanking him and confirming I'd follow up at my quarterly review. Then I updated my resume for the first time in three years. Not because I wanted to leave — I had genuinely liked this job. But because I understood now that the company's relationship with me was one of assumed loyalty rather than reciprocal respect. They had expected me to stay quiet. They had not expected me to know. And now that I knew, I was going to act accordingly — beginning with knowing exactly what I was worth on the open market. Being offended without becoming strategic is just being hurt. I was both."
+    },
+    {
+      "id": 26,
+      "topic": "A person's biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Ingrid gave one interview about the biography, to a climbing magazine. She was measured. She corrected three factual errors. She said she found the process of being written about without consent 'clarifying.' When the interviewer asked what it clarified, Ingrid said: which relationships she'd trusted too readily, and what she actually wanted her record to say. After the interview was published, she started working on her own memoir, which she had been putting off for years. She did not do this to compete with Perret's book. She did it because she had discovered, in the offense of seeing herself written by someone else, exactly what she wanted to say for herself. Being interpreted without permission had at least given her that: the urgency to speak first, in her own voice, before anyone else got there."
+    },
+    {
+      "id": 27,
+      "topic": "A person's recipe has become famous under another name",
+      "narration": "first-person",
+      "text": "I wrote to Mama Bela's company — a form submission through their website, which felt appropriately absurd. I explained the provenance of the recipe, named my grandmother, and attached a scan of the original cookbook page with the attribution to 'a regional contributor.' I didn't ask for compensation. I asked for acknowledgment. Their PR team responded in four days with a form letter about their commitment to authentic recipes and a coupon for twenty percent off my next purchase. I sat with the coupon for a moment. Then I threw it away. The offense was complete: my grandmother had given the world something real and sustaining, and in exchange she had been smoothed into 'a regional contributor' and then into no contributor at all. The coupon was the final word in that story, and it said everything."
+    },
+    {
+      "id": 28,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "David Lim had emailed eventually, warmly, with apologies for the abrupt departure. He mentioned health considerations he hadn't shared widely. He asked about Priya's research with genuine interest. Priya wrote back and they exchanged two more emails, pleasant and collegial. She did not tell him what she had felt when she read the newsletter. She wasn't sure it would be useful to him, and she was a precise person about usefulness. She continued to respect his work and the years of mentorship he had given her. She also quietly recalibrated. She had organized her professional identity partly around his regard for her. That recalibration wasn't devastating — it was simply necessary. She was enough of a scientist to update her models when new data arrived, even when the data was uncomfortable."
+    },
+    {
+      "id": 29,
+      "topic": "Someone finds their parent's draft letter of resignation from decades ago",
+      "narration": "first-person",
+      "text": "I took the letter home. I have read it many times now, and each time I read it I notice something different — a word I missed, a hesitation in the phrasing, a place where he crossed something out and rewrote it. He was not a dramatic man. The letter is not dramatic. It is quiet and sad and specific about things that, reading it now, I recognize from my own experience of being in a family that loves you and still sometimes fails to see you. The offense I felt in the attic has softened. What has stayed is the wish that someone had read this letter when he was alive. That he had sent it. That we had known to ask. I am offended, still, by the silence we all kept without knowing we were keeping it."
+    },
+    {
+      "id": 30,
+      "topic": "A teacher receives an unexpected gift from a former student",
+      "narration": "third-person",
+      "text": "Patricia wrote Brent back, thanking him for the painting and acknowledging that she was glad his work had flourished. She did not say that she had spent years wondering about him, because she hadn't. She had made a decision and moved on, as professional judgment requires. The response she wrote was brief and genuine. She was glad he was well. She appreciated the gesture. She displayed the painting on the wall opposite her desk, where she could see it without looking for it. Over time, the offense faded into something more neutral: a reminder that students processed their experiences in their own time, on their own terms, and that sometimes they came back to teachers with narratives that rearranged the original event into something more comfortable for them. Patricia preferred the original event. It had been clear and correct."
+    },
+    {
+      "id": 31,
+      "topic": "A person finds out their article was published under someone else's name",
+      "narration": "third-person",
+      "text": "Yara's department chair had been more outraged on her behalf than she had permitted herself to be in public. He wanted to file a formal complaint against Dr. Finch with the institution that employed him. Yara said she appreciated the support and asked him to let her decide the next step. She spent a week thinking. She decided against the formal complaint not because she forgave the situation but because she knew what formal complaints cost in time and attention and professional goodwill, and she needed those resources for her research. The offense was real. The strategic response was not the emotionally satisfying one. She gave a talk at a conference six months later that cited the reclaimed article prominently and received significant attention. Her name was on everything. She made sure of that now."
+    },
+    {
+      "id": 32,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "A food journalist called to ask if I wanted to respond to the review on record. I thought about it for a day. I called her back and said yes. I gave her four sentences. I said the spring menu reflected eight months of development. I said the phrase 'confused international student' struck me as doing more than criticizing a menu. I said I trusted that readers could distinguish between culinary criticism and commentary on a person's origins. And I said I looked forward to continuing to cook exactly as I cooked. The journalist published the quotes. I received a hundred emails from other chefs, many of them women of color, saying they recognized the specific quality of that particular dismissal. I was grateful for the recognition. I was also clear-eyed about it: being recognized in your offense is not the same as the offense being repaired."
+    },
+    {
+      "id": 33,
+      "topic": "Someone discovers their mother kept every school assignment",
+      "narration": "third-person",
+      "text": "At Reyna's mother's birthday dinner the following spring, Reyna gave her a framed copy of the poem from fourth grade — the one about a turtle who wanted to see the sea. Her mother cried in the way that meant she understood what the gift was. The note from when Reyna was fifteen was never mentioned. It existed in the folder at Reyna's house now, part of the record. Reyna didn't need her mother to account for it further. What she had needed was to acknowledge it to herself: that she had been seen clearly by the person who loved her most, and the seeing had sometimes been painful, and the love had continued anyway. Being offended and being loved were not contradictions. She had needed to learn to hold both."
+    },
+    {
+      "id": 34,
+      "topic": "A person's teenage diary has been published online",
+      "narration": "first-person",
+      "text": "Kira didn't reach out again after I told her not to. Some mutual friends eventually noticed the silence and asked what had happened. I told them what had happened, simply and without embellishment. Most of them looked uncomfortable, which I understood: nobody likes having to account for a friendship when it fractures. A few of them said they understood why I'd ended the contact. One of them asked whether I was sure it warranted losing the friendship. I said I wasn't ending the friendship as punishment. I was ending it because Kira had demonstrated, clearly, how she valued my privacy. That information was relevant to whether I wanted to remain close to her. This was not dramatic. It was simply the updating of an inventory. The offense had revealed something true. I was making decisions based on that truth."
+    },
+    {
+      "id": 35,
+      "topic": "An employee finds out a junior colleague makes more money",
+      "narration": "third-person",
+      "text": "At Camille's quarterly review, Kevin announced that HR had approved a salary adjustment bringing her in line with 'current market standards.' The number represented a twelve-thousand-dollar increase. Kevin presented it as though it were a gift. Camille thanked him and noted, for the record, that the adjustment simply brought her salary to where it should have been for the last six years. Kevin said he hoped this showed the company's commitment to her career. Camille said she appreciated the action and hoped it reflected a genuine reorientation rather than a response to a specific incident. Kevin looked flustered. Camille shook his hand and went back to her desk. The adjustment was right. The fact that it required her to fight for it remained. Both facts were part of the record now."
+    },
+    {
+      "id": 36,
+      "topic": "A person's biography was written without their knowledge",
+      "narration": "first-person",
+      "text": "The memoir came out eighteen months after Perret's biography. The reviews were good. Several of them compared the two books and found mine more revealing, more dimensional. One reviewer wrote that where Perret's portrait was 'carefully assembled,' mine was 'nakedly honest.' I wasn't sure that was entirely a compliment. But it was mine. My words, my sequence, my chosen silences. What I discovered in writing it was that the offense of being written about had clarified what I actually wanted to say. I had spent years avoiding the project because I didn't know what story I was telling. Perret's unauthorized version had shown me, in the most uncomfortable way possible, exactly what story I was not. Sometimes offense is a kind of compass. It points toward what matters, even if the pointing hurts."
+    },
+    {
+      "id": 37,
+      "topic": "A person's recipe has become famous under another name",
+      "narration": "third-person",
+      "text": "Marek's daughter, Petra, had pursued the matter further through a food journalist she knew. The story ran in a regional food magazine: 'The Forgotten Source: One Family's Soup and the Cookbook That Erased Its Origins.' The article included a photograph of Marek's grandmother from 1971. Mama Bela's company did not respond to the journalist's inquiry. But the story circulated in certain food-world circles and several food historians took up the provenance question publicly. Marek was not restored to the soup's packaging. But his grandmother's name was in print somewhere now, attached to what she had made. Petra framed the magazine page and gave it to him. He cried in a way he hadn't in years. The offense remained. It had also produced a small, permanent record. That was enough. It had to be."
+    },
+    {
+      "id": 38,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "first-person",
+      "text": "I gave a keynote address at a conference last year and I thanked Dr. Lim in the acknowledgments, which is the appropriate thing to do. His mentorship was real and it shaped my career, and intellectual honesty requires that I say so. I mean it when I say it. But I have stopped carrying his estimation of me as central evidence about my own worth. I replaced it, gradually, with my own work and my own judgment. This is perhaps what his retirement taught me, more usefully than any explicit lesson: that the measure of a mentor's success is not whether they stay but whether you can continue without them. I can. I believe he would say he's glad. I'm not sure I need him to say it anymore."
+    },
+    {
+      "id": 39,
+      "topic": "Someone finds their parent's draft letter of resignation from decades ago",
+      "narration": "third-person",
+      "text": "Lena had her father's letter laminated and placed it in a box with his other papers — not to preserve the offense but because it was part of him. Six months later she began seeing a therapist, not specifically because of the letter but partly because of it. She said in her first session that she had recently discovered that her father had been carrying something she hadn't known how to look for. The therapist asked what she wanted to do with that knowledge. Lena said she wanted to be better at looking. She wanted to be a person who asked the questions that needed to be asked before someone had to write them in a letter that was never sent. The offense had become a project. She thought her father would have understood that transformation."
+    },
+    {
+      "id": 40,
+      "topic": "A teacher receives an unexpected gift from a former student",
+      "narration": "first-person",
+      "text": "I showed the painting to a colleague during a department meeting break. She said it was beautiful and asked if it made me feel good about the choice I'd made fifteen years ago. I said it made me feel something more complicated than good. She asked me to explain. I said: when Brent submitted work that wasn't his, he did something wrong. The fact that failing him ultimately benefited him doesn't change the nature of the original act. The painting reframes that act as a turning point in his story, which I'm glad it was. But it wasn't a turning point in my story. In my story, I did my job correctly. I don't need a painting to feel good about that. I needed to do it correctly. I did. That was enough then and it remains enough now."
+    },
+    {
+      "id": 41,
+      "topic": "A person finds out their article was published under someone else's name",
+      "narration": "first-person",
+      "text": "Dr. Finch sent me an email eventually. He said he had not known the submission system had attached my draft as the primary file, that he had used my document only as a structural reference for his own piece, which had somehow been lost in the process, and that he was profoundly sorry. The apology was detailed and, I thought, mostly sincere. I wrote back that I accepted his explanation and wished him well. I did not tell him what I actually thought, which was that a man who uses another researcher's draft as 'structural reference' without asking or crediting has already decided that her work is less important than his convenience. The accident in the portal was the second wrong. The first was the one he didn't mention."
+    },
+    {
+      "id": 42,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "third-person",
+      "text": "The critic in question ate at Amara's restaurant again in November, apparently incognito, though her staff recognized him within minutes. He ordered the tasting menu. Amara cooked everything herself, which was unusual at this point in her career. She sent each course out with her usual precision. The critic ate in silence. His review this time ran to six paragraphs and described the winter tasting menu as 'one of the most confident and coherent meals I have eaten this year.' He did not mention the spring review or the 'confused international student' phrase. Amara read the new review twice, set it down, and went back to the kitchen. She appreciated the reversal. She had not needed it. What mattered to her now was the same thing that had always mattered: the cooking itself, completely and unapologetically hers."
+    },
+    {
+      "id": 43,
+      "topic": "Someone discovers their mother kept every school assignment",
+      "narration": "first-person",
+      "text": "I've told this story a few times — the folder, the note, the attic — and people always want to know how I resolved it with my mother. The honest answer is that I didn't resolve it. I absorbed it. The note from when I was fifteen now lives alongside everything else I know about her: her fear, her love, her particular way of expressing both through record-keeping. She is not the person who wrote that note. She is also the person who wrote it. I am not the kid who didn't have discipline. I am also the kid she was afraid for. We contain our moments. I try to be offended without being defined by the offense. Most days I manage. Some days I'm back in the attic, reading it for the first time."
+    },
+    {
+      "id": 44,
+      "topic": "A person's teenage diary has been published online",
+      "narration": "third-person",
+      "text": "A year after the takedown, Simone found herself writing about the experience for an essay in a literary magazine. She wrote about the violation clearly and without embellishment — the specific quality of seeing yourself read by strangers who find your sincerity amusing. She wrote about privacy as something most people only think about when it's gone. The essay was published and received substantial attention. Several people wrote to her saying they had experienced similar violations and hadn't had the language for what they felt. Simone was glad she'd written it. She was also clear-eyed about what it was: an attempt to do something with an offense that couldn't otherwise be undone. The diary pages had been public. Now she had made something public on her own terms. The ledger was not balanced. But it was hers."
+    },
+    {
+      "id": 45,
+      "topic": "An employee finds out a junior colleague makes more money",
+      "narration": "first-person",
+      "text": "I accepted the offer from the competing firm the following spring. Twenty percent more than my corrected salary at the old company, with a title that matched what I'd actually been doing for years. Kevin sent me a message saying he was sorry to see me go and that I had been 'a cornerstone of the team.' I thanked him and meant it. The team was good. The work had been good. The offense wasn't about Kevin or even about Dane, who was perfectly competent and had done nothing wrong. The offense was about finding out what I had been worth to the company in real-dollar terms — and understanding that the number was 'just enough to stay quiet.' I was not interested in being that number. I found a company interested in a different one."
+    },
+    {
+      "id": 46,
+      "topic": "A person's biography was written without their knowledge",
+      "narration": "third-person",
+      "text": "Ingrid and Charles Perret appeared on the same panel at a literary festival two years after the biography's publication. The moderator asked how they felt about the experience from each side. Perret said he had learned to be more considerate of subject consent. He said it thoughtfully. Ingrid said she had learned to speak sooner and more specifically about her own life, before someone else decided to speak for her. The audience laughed at both responses. Afterward, they had a brief conversation in the hallway. It was civil. Ingrid thanked him for the factual corrections he'd made in the second edition. He said he knew the book hadn't been easy for her. She said 'easy' wasn't the word she would have used. They shook hands and went in opposite directions. Some offenses become history without becoming resolved. That was enough."
+    },
+    {
+      "id": 47,
+      "topic": "A person's recipe has become famous under another name",
+      "narration": "first-person",
+      "text": "I make the soup every winter. The real version, the one my grandmother made, which is slightly different from the can — she added a bay leaf and used a pork bone for the stock, and the cider vinegar went in at the very end so it stayed bright. I teach it to anyone who asks. I tell them who it came from. I tell them the name of the town she left, and the year, and the fact that she was twenty-three and spoke no English but knew how to make something that could sustain a person through cold weather. Giving food a name is not nothing. It is how we pass things forward honestly. I refuse to participate in the erasure, even in a small kitchen, even just for myself. Her name is part of the recipe. It always was."
+    },
+    {
+      "id": 48,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "Dr. Lim had sent a hand-written card two months after the newsletter, explaining more fully about the health situation. It had required rapid decisions and he had not managed the transitions gracefully. He wrote that he was proud of Priya's career in a way that felt earned and specific. She read the card at her kitchen table on a Sunday morning. She appreciated it. She put it in the same drawer where she kept important correspondence. It did not undo the newsletter, but it added itself to the full account of who David Lim was to her: a complex person, a genuinely valuable mentor, someone who had also failed her in a moment when she had needed to feel counted. That complexity, she decided, was the truth. She was a scientist. She kept the whole dataset."
+    },
+    {
+      "id": 49,
+      "topic": "Someone finds their parent's draft letter of resignation from decades ago",
+      "narration": "first-person",
+      "text": "My brother found out I had the letter when he was helping me move. He held it for a long time and then gave it back without reading it. I asked why he hadn't read it. He said he didn't think he needed to. I asked if he remembered anything from that year that seemed off. He said Dad had been quiet. I said Dad was always quiet. He said it had been a different kind of quiet. We sat with that for a while. Two children who had grown up in the same house and missed the same signal in different ways. The offense, I think, belongs to no one. It was just the way people kept things inside because they didn't have the words or the courage or the right moment. It cost something. We are still accounting for it."
+    },
+    {
+      "id": 50,
+      "topic": "A teacher receives an unexpected gift from a former student",
+      "narration": "third-person",
+      "text": "A year after receiving the painting, Patricia learned from a colleague that Brent had told the story of being failed by a teacher — at a gallery opening, apparently — as the central narrative of his creative development. He had told it generously, without naming her, framing her as a necessary antagonist in his becoming. Patricia heard this secondhand and spent an evening considering what she felt. She felt, she decided, that being a character in Brent's story was a mild version of the same thing: being used as material without being asked. She had been a teacher, not a narrative device. She had made a professional decision. If it had shaped him, she was glad. But she hadn't been trying to shape him. She had been trying to hold a standard. Those were different things, and the difference mattered to her."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "emotion": "sluggish",
+  "stories": [
+    {
+      "id": 1,
+      "topic": "An employee is transferred to a different department",
+      "narration": "first-person",
+      "text": "They moved me to the compliance department three weeks ago and I still feel like I'm wading through concrete. My old role in marketing had a rhythm I'd spent two years learning. Here, everything is new — the software, the reporting structure, the vocabulary — and my brain refuses to absorb it at normal speed. I sit at my desk and read the same paragraph of a policy document four times and it still slides off. My new manager, Derek, is patient and thorough and I'm grateful for that, but I can feel him watching me from the corner of my eye, waiting for me to be useful. Today I had to ask my colleague Priya to walk me through the compliance tracking system for the second time this week. I apologized. She said it was fine. I looked at my screen after she walked away and I felt like a car with a dead battery — everything necessary was in place, except the thing that makes it all go."
+    },
+    {
+      "id": 2,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "third-person",
+      "text": "Terrence found the listing while he was scrolling Zillow out of habit, the way people do at the end of a long, directionless day. He recognized 14 Maple Crest Road immediately — the blue shutters, the cracked front step, the oak tree in the corner of the yard that his father had planted the summer Terrence was born. It was for sale. The current owners had painted the interior a bright white. Terrence sat back in his chair. He moved the cursor around without clicking anything. He felt heavy and slow, the way he always felt in winter when his energy pooled somewhere just out of reach. He saved the listing without knowing why. He thought about calling his sister Diane but didn't reach for his phone. He thought about driving by but couldn't quite generate the will for it. He closed the laptop and sat in the dark kitchen for a while, heavy and quiet and still."
+    },
+    {
+      "id": 3,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "The review went up on Thursday morning. I read it before the lunch rush, hunched over my phone in the walk-in cooler where it's cold and no one can see my face. Jerome Lattimore, food critic for the Metro Weekly, said my lamb was 'texturally confused' and my dessert menu 'an act of polite ambition.' I set my phone in my apron pocket and stood there among the produce for a while. My sous chef Rafael knocked on the cooler door to ask if I was coming back. I said yes. I came back. I've been cooking since I was seventeen years old — twenty-two years of kitchens. I know how to take a review. But something about these particular words sat heavy in me all day, slowing everything down. I plated orders mechanically. I corrected a sauce on autopilot. I said the right things to my team. My body worked while my brain moved slow and thick through Lattimore's words."
+    },
+    {
+      "id": 4,
+      "topic": "An athlete is asked to switch positions",
+      "narration": "third-person",
+      "text": "Coach Delphine called Marisol into the office on Wednesday and told her she'd be moving from center midfielder to defensive back for the rest of the season. Marisol sat in the folding chair across the desk and listened and said all the right things — she was a team player, she'd make it work. But walking out of the office and onto the training pitch, she felt a kind of drag in her body she didn't have a name for. Defensive back was a position she'd played in youth league, years ago. She knew the mechanics. But the logic of it — the scanning, the decision-making — sat opposite to everything her body had been building for years. At practice that afternoon she was half a beat behind. Her reads were slow. She could feel herself thinking where she should be reacting. Her teammate Jada kept looking at her with gentle concern. Marisol shook her legs out and tried again, and again."
+    },
+    {
+      "id": 5,
+      "topic": "Someone receives a package intended for the previous tenant",
+      "narration": "first-person",
+      "text": "There's been a package on my kitchen counter for six days addressed to a W. Svensson. I should deal with it. I've said that to myself every morning: deal with the package today. I could write 'return to sender' on it, or look up this W. Svensson, or drop it at the post office. The post office is four blocks away. None of these tasks are difficult. And yet here we are on day six, and the package sits there, and I sit here with my coffee, and I look at it, and I think about doing something, and then I don't. This is not who I am, normally. Normally I am a person who handles things. But lately everything feels like it's moving through a medium denser than air — every task takes twice the energy it should and I arrive at the simplest thing already half-depleted. W. Svensson. I'll do it this afternoon, I tell myself again."
+    },
+    {
+      "id": 6,
+      "topic": "Two siblings inherit their grandmother's house",
+      "narration": "third-person",
+      "text": "The lawyer had explained everything clearly: the house on Birchwood Lane was left equally to Vivian and her brother Claude. They sat in the lawyer's office after the meeting, not quite looking at each other. Neither of them wanted to fight, exactly. Neither of them had the energy for it. Vivian wanted to keep the house. Claude, who lived in another state, felt they should sell. The logic of each position was plain, and yet the conversation between them moved at half-speed — one of them would start a sentence and trail off; the other would begin a response and lose it. They were both grieving, both foggy with it. The kind of grief that slows everything to a crawl. They agreed to give each other a month to think. Outside the office, they stood on the sidewalk in the October light, not quite ready to separate, not quite ready to talk any more. Claude patted Vivian's shoulder. She nodded. They stood."
+    },
+    {
+      "id": 7,
+      "topic": "A student learns their thesis advisor is leaving the university",
+      "narration": "first-person",
+      "text": "Professor Hadley told me over email — which is maybe the most Hadley thing imaginable — that she's taken a position at Oxford and will be leaving at the end of the semester. I'm three chapters into my dissertation. I've been working with her for four years. I read the email at my desk and sat very still for a while. I've been running low on energy for weeks now — the dissertation grind, the teaching assistant load, the general dimness of late winter — and this news hit into that low-energy state and made everything even slower. I tried to make a list of next steps: contact the department, identify potential replacement advisors, review my timeline. I stared at the list. The list stared back. I ate a bowl of cereal for dinner and watched TV without registering any of it and went to bed at nine. I'll handle the list tomorrow. Tomorrow my brain might actually move."
+    },
+    {
+      "id": 8,
+      "topic": "Someone finds a wallet containing a large sum of cash",
+      "narration": "third-person",
+      "text": "Donna found the wallet on the bench outside the library — brown leather, fat with bills. She picked it up and sat down with it and looked inside. There was a driver's license belonging to a man named Gerald Forsyth and what turned out to be eleven hundred dollars in cash. Donna sat there for longer than she expected to. She was not tempted to keep it; that wasn't the issue. She just couldn't seem to generate the momentum to take the next step. The library had a lost-and-found. The police station was nearby. She could call Gerald Forsyth directly — his number was in a business card in the wallet's sleeve. All of these were simple options. Donna sat with the wallet in her lap, watching the street, feeling the particular heaviness that had settled over her lately like a second skin. She'd been this way for months. Eventually she stood and walked into the library and handed it to the front desk."
+    },
+    {
+      "id": 9,
+      "topic": "An employee is asked to train their replacement",
+      "narration": "first-person",
+      "text": "They've given me six weeks to train Colton before my position is eliminated. Six weeks. Colton is twenty-four and eager and asks a lot of questions and it's not his fault any of this is happening. I know that. But sitting across from him every day and walking him through the systems I've spent eight years building expertise in — it takes everything I have. And I don't have much lately. Every morning is a slow start, a long gathering of myself into something functional. I put one foot in front of the other. I show Colton the reporting process, the client protocol, the shortcuts I've developed over years of trial and error. I do this at a pace that feels geological. My supervisor Patricia says I'm doing a 'wonderful job with the transition.' She says it like it's a compliment. I smile and nod and go back to my desk and sit there for a minute before I can start the next thing."
+    },
+    {
+      "id": 10,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "Nadia learned about Marcus Bloom's retirement from a departmental email blast, along with everyone else. He had left no note for her, no message, nothing to mark the decade they'd worked together — the drafts he'd reviewed, the opportunities he'd opened, the way he'd told her, once, that she was going to be fine when she hadn't believed it. Nadia read the email at her desk at the end of a long Friday and felt something slow and heavy settle over her. Not dramatic. Not sharp. Just a weight, a kind of graying. She stayed in her chair after everyone else had gone, looking at the screen without seeing it. She thought about sending him a message, something to say she wished they'd had a proper goodbye. She typed and deleted several versions. None of them felt right. She saved a blank draft with his name in the subject line and shut the computer off. The office was quiet and she sat in it for a little while before she could make herself leave."
+    },
+    {
+      "id": 11,
+      "topic": "An employee is transferred to a different department",
+      "narration": "first-person",
+      "text": "Week two in accounting. My prior experience with spreadsheets extends to a modest personal budget and a shared grocery list. My new colleagues — Fern and Augusto and a man named Bob who types at extraordinary speed — have been patient, but there's only so much patience can accomplish. My brain simply won't move fast enough through the new material. I understand a concept, then it slips. I grasp a formula, then it dissolves. It's like trying to hold water with my hands. Today Fern showed me how to cross-reference two ledger columns for the third time this month. I took careful notes. Fern was kind. I came home and sat on my couch for forty-five minutes without turning on any lights and thought about all the things I used to know how to do, back in the department where I was competent, where my brain was quick, where I arrived each morning already in motion."
+    },
+    {
+      "id": 12,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "third-person",
+      "text": "Helena found the listing by accident, researching home prices in her old neighborhood for an article she was writing. 22 Aster Court. The photos showed her old house repainted and refurnished and unfamiliar in its familiarity. Her bedroom had been converted to a home gym. The kitchen was unrecognizable. She scrolled through the photos slowly, the way she did everything lately — she'd been in a months-long sluggish stretch, the kind where evenings blurred and weekends passed without momentum. The house on screen looked like it had moved on decisively. Helena felt no such momentum. She looked at the price and couldn't decide if it was high or low. She added the listing to her reading list without a clear reason. She meant to call her mother and tell her about it. She'd been meaning to call her mother for three weeks."
+    },
+    {
+      "id": 13,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "I've had bad reviews before. I know how to shake them. This one was different because it was specific — not sloppy or vague but precise. Diana Worthing at the Tribune said my tasting menu showed 'technical ambition without emotional coherence.' I've been turning that phrase over in my head for three days like a stone in a tumbler. I work in the kitchen and I move and I cook and I correct, but underneath it all something is grinding slow. My line cooks have noticed. My pastry chef Aiko left a chocolate tart on my cutting board with a Post-it that said 'you okay?' which is either touching or alarming, probably both. I have not changed the menu. I have not called Worthing's editor. I have not done any of the things an energized version of me would do in response to a review like this. I have cooked, slowly, and thought, slowly, and waited for whatever this fog is to lift."
+    },
+    {
+      "id": 14,
+      "topic": "An athlete is asked to switch positions",
+      "narration": "third-person",
+      "text": "Rashid had played point guard since he was nine years old. Every instinct in his body was calibrated for that role: the court vision, the pace management, the reading of defenders' weight. When Coach Warren moved him to shooting guard before the playoffs, the recalibration required was immense. At practice he kept defaulting to his old patterns — drifting toward the ball-handling, initiating the play instead of receiving it. His teammates were accommodating but he could feel the friction. Off the court he was slow and heavy, spending evenings on the couch without energy even for video games. Everything felt like it was processing a half-second late. 'It's a mental block,' Coach Warren told him. 'Once it clicks, you won't look back.' Rashid nodded. He wanted to believe it. He went home and ran drills in the driveway until it was dark, his body practicing what his mind couldn't quite agree to yet."
+    },
+    {
+      "id": 15,
+      "topic": "Someone receives a package intended for the previous tenant",
+      "narration": "first-person",
+      "text": "W. Svensson's package is still on my counter. It's been ten days. My friend Leila called this weekend and I mentioned it and she said 'just write 'return to sender' on it, it takes thirty seconds' and I said 'I know, I will' and then I didn't. I have been 'about to do' things for weeks now. The energy between intention and action has completely dried up. It's not depression, exactly, or maybe it is — I'm not sure where sluggishness ends and something more serious begins. I just know that every task, even small ones, requires a kind of activation that I'm not currently producing. W. Svensson's package is proof. I look at it while I drink my morning coffee. I have noticed that it is slightly heavy for its size. I have not written 'return to sender.' It sits there, patient and mysterious, outlasting my good intentions every single day."
+    },
+    {
+      "id": 16,
+      "topic": "Two siblings inherit their grandmother's house",
+      "narration": "third-person",
+      "text": "Anton and his sister Bela hadn't spoken much in the week since the will was read. The house was the main thing — the house and what to do with it. Anton knew they needed to decide, and soon, before carrying costs started adding up. He'd drafted an email to Bela twice and deleted it both times. He sat at his kitchen table with a legal pad and tried to write down the options, but every time he started, his pen slowed and his thoughts thickened. He'd been like this for weeks before their grandmother died, and the grief had made everything heavier still. Bela was probably the same way. They were both moving slow through the same difficult weather. Anton put the pen down and made himself a cup of tea and stood at the window looking at his backyard. He'd write the email tomorrow. He'd been saying that since Tuesday."
+    },
+    {
+      "id": 17,
+      "topic": "A student learns their thesis advisor is leaving the university",
+      "narration": "first-person",
+      "text": "I've been trying to write Chapter Four for six days. Before Professor Yuen told me she was taking a leave of absence, I'd been moving well — two thousand words a day, clean and focused. Since then, nothing. I sit at my desk and open the document and look at the blinking cursor and my brain simply refuses to engage. It's like trying to start an engine in cold weather. I know the material. I know what the chapter needs to do. The knowledge is in there; the access is blocked. I've tried changing locations — the library, a coffee shop on Drake Street, my kitchen table. Same result. I scroll social media. I reorganize my notes. I eat lunch and come back and sit and look at the cursor again. My program has three potential replacement advisors but I can't bring myself to email any of them yet. One problem at a time. Today the problem is just: move."
+    },
+    {
+      "id": 18,
+      "topic": "Someone finds a wallet containing a large sum of cash",
+      "narration": "third-person",
+      "text": "Miguel found the wallet on the subway seat next to him during his evening commute. He was exhausted from a day that had asked too much of him and he sat with the wallet in his hands, going through the motions of figuring out what to do, but slowly. There was seventeen hundred dollars in the wallet. There was a license belonging to a woman named Patricia Huang who lived in Forest Hills. Miguel looked at the license photo for a while. Patricia Huang looked like someone's grandmother. He should call. The number was probably findable. He should turn it in at the next station. He should do something. The train rocked and the overhead lights flickered and Miguel sat there, the wallet in his lap, moving through the evening city at subway speed, the options all available to him and none of them reached for. At his stop he finally stood and took the wallet with him and walked to the nearest police station."
+    },
+    {
+      "id": 19,
+      "topic": "An employee is asked to train their replacement",
+      "narration": "first-person",
+      "text": "There are days when I show up and walk through the motions of training Kendall and I have no idea afterward what I actually communicated. I was present in body. I used the words. I pointed at the screen. But between intention and execution there was something missing — some animating force that usually runs things — and I came home with nothing left, no feeling of accomplishment, just a flatness that extended from my couch to the ceiling. Kendall is doing well, I think. She asks good questions and takes notes. She'll be fine. I am the one who is not fine, though 'not fine' isn't even quite accurate — I'm functional, just slow. Like a computer running twelve things at once. Everything is possible, everything is getting done, at this grinding, graceless pace that nobody notices but me. And maybe Kendall. She sometimes looks at me with something almost like concern."
+    },
+    {
+      "id": 20,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "For a week after she found out, Camille told no one about what she was feeling. She went to work and she graded papers and she attended meetings and she was fine, but she was fine at the pace of something moving through deep water. Her mentor, Dr. Adela Reiss, had retired quietly, without a ceremony, without the lunch Camille had been imagining for years. Camille had planned a small speech. She had been planning it intermittently for two years. And now there was no occasion for it. She sat in faculty meetings and was aware that the chair next to where Dr. Reiss used to sit was now occupied by someone new — a young man from Rutgers who wore bright ties. Camille did not dislike him. She simply moved around him slowly, carefully, the way you move around new furniture in an old room."
+    },
+    {
+      "id": 21,
+      "topic": "An employee is transferred to a different department",
+      "narration": "first-person",
+      "text": "Month two in data management. It is marginally better than month one. I can now do about sixty percent of the core tasks without consulting the manual. The other forty percent I still approach with the slow, deliberate caution of someone disarming something fragile. My old colleagues in communications have stopped texting to check in, which I suppose means the novelty of my suffering has worn off. My new colleagues are technically competent and mostly friendly. I am technically present and mostly trying. I arrive at the office, make my coffee, and have a short internal conversation with myself about choosing to engage with the day. Then I engage, slowly. I produce work. The work is mostly accurate. My manager Phoebe says I'm 'coming along nicely,' which I choose to interpret generously. I come home in the evenings and feel like I've run a race I didn't train for. I make dinner. I go to bed early. I try again."
+    },
+    {
+      "id": 22,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "third-person",
+      "text": "George hadn't expected to feel anything when he saw the listing — he'd moved out at eighteen and hadn't been back in twenty years. But there it was: 7 Poplar Street, his old house, for sale, and something thickened in him as he scrolled through the photos. The backyard looked smaller than he remembered. Someone had paved over the garden his mother kept. He spent the evening moving slowly between his apartment and his own thoughts, doing nothing particular with any real efficiency. He started to read a book and set it down. He started a show and paused it. He sat at the kitchen table with a cup of tea and held it without drinking. The feeling wasn't grief, exactly. It was heavier and more formless than grief. It was more like being asked to move quickly through something that insisted on its own pace."
+    },
+    {
+      "id": 23,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "Service tonight was fine. The food was fine. Everything is fine, and has been fine for two weeks, and I'm beginning to think 'fine' is what happens to me when I stop being able to move with any velocity. Ever since Peter Cho's review — he called my risotto 'a safe choice from a chef who seems to be playing it safe across the board' — I've been cooking like a man walking through fog. Safe. I hate that word now. I've been trying to cook something ambitious, something that proves him wrong, and I cannot finish the development on anything. I start a dish and lose my sense of where it's going. I rework a sauce and end up back where I started. My creativity has slowed to a trickle. My sous chef Diego keeps asking what's coming next and I keep saying 'working on it.' I am working on it, at the pace of a very slow glacier."
+    },
+    {
+      "id": 24,
+      "topic": "An athlete is asked to switch positions",
+      "narration": "third-person",
+      "text": "Petra had been a setter for twelve of her twenty-three years. The volleyball court had a grammar she'd learned young and deeply. When Coach Rivera told her she'd be moving to outside hitter for the final tournament, Petra received the news calmly and then spent the next week feeling like a tourist in her own sport. Practice was a constant low-grade frustration. Her movements were right but late. Her swings connected but without conviction. She hit balls into the net that any fourteen-year-old hitter could have cleared. At home she moved slowly through her evenings, eating without enthusiasm, half-watching television, going to bed early and lying awake. It wasn't injury and it wasn't illness. It was the specific sluggishness of being uprooted from competence. She trusted the process, mostly. But the process was slow and her body felt it every day."
+    },
+    {
+      "id": 25,
+      "topic": "Someone receives a package intended for the previous tenant",
+      "narration": "first-person",
+      "text": "The package from W. Svensson's life has now been here for two weeks and I've started considering the possibility that it simply lives here now. I emailed my landlord to ask what the protocol was. My landlord replied three days later: 'just take it to the post office.' The post office is four blocks away. I've passed it every day on my lunch walk. I have not gone in. I stand outside sometimes, with the intention of going in, and then don't go in, and walk on. I've started inventing reasons. There's a line. I forgot the package. I left too late. These are not good reasons. I am a person who does not usually have this much friction between intention and action. But lately everything is glued. The smallest tasks arrive pre-weighted with effort I don't have. W. Svensson's package and I are stuck here together, apparently, and neither of us is going anywhere fast."
+    },
+    {
+      "id": 26,
+      "topic": "Two siblings inherit their grandmother's house",
+      "narration": "third-person",
+      "text": "Mireille hadn't sorted through her grandmother's belongings yet. It had been six weeks. Her brother Étienne called every few days to ask about progress and she said 'soon' and meant it less each time. She had driven to the house twice and both times sat in the car in the driveway for a while and then driven home. She wasn't afraid of the memories. She wasn't avoiding the grief. She simply could not summon the energy to begin the enormous, tender, necessary work of it. She felt sluggish in a way that was harder to explain to Étienne than to herself. She knew the inertia would break eventually. It always did. But for now she moved through her days at reduced capacity, and the house on Rue des Tilleuls sat unchanged, full of her grandmother's things, patient as a house can be."
+    },
+    {
+      "id": 27,
+      "topic": "A student learns their thesis advisor is leaving the university",
+      "narration": "first-person",
+      "text": "I had my first meeting with my provisional new advisor today. Her name is Professor Singh and she is sharp and careful and clearly brilliant, and I came home and sat on my couch and felt nothing like relief. I feel like a radio station that's just slightly off its frequency — everything is close but not quite tuned. My old advisor Dr. Mako and I had built a working relationship over three years, and starting again is going to require energy I currently can't locate. Professor Singh wants to read my first three chapters before our next meeting. They're fine chapters. But rereading them tonight to anticipate her questions, I moved through the pages slowly, getting stuck on things I'd long since resolved, second-guessing settled arguments. The thesis hasn't changed. I've changed — or rather, something has slipped. I'm functioning but underwater, and everything takes about twice as long."
+    },
+    {
+      "id": 28,
+      "topic": "Someone finds a wallet containing a large sum of cash",
+      "narration": "third-person",
+      "text": "Sadie found it in the park, lodged in the roots of a tree where someone must have dropped it. It had been a heavy week and she was on her slow walk home — she'd started taking longer routes home because walking was the one thing that didn't feel like effort. The wallet contained over a thousand dollars and a library card belonging to someone named David Osei. Sadie sat on a nearby bench with the wallet in her hands. She would return it, obviously. She wasn't the kind of person who kept found money. She just couldn't immediately decide how. She thought about going to the library. She thought about calling the number listed under the card. She sat for a while longer, watching the park empty of its afternoon joggers. Eventually she got up and walked to the nearest police precinct and filed a found property report and gave the wallet to the officer at the desk."
+    },
+    {
+      "id": 29,
+      "topic": "An employee is asked to train their replacement",
+      "narration": "first-person",
+      "text": "Today Brent got through the client intake process without asking me for help. I sat nearby and watched and he didn't look over once. I should feel glad about that. The training is working; the knowledge is transferring. But what I actually felt was a kind of slow, sinking recognition — that every skill I successfully teach is a brick removed from the wall between me and being entirely redundant. I ate my lunch at my desk in the break room and didn't speak to anyone. My colleague Frances asked if I was okay and I said 'just tired.' That's partly true. I am tired in the low-grade sluggish way I've been tired for weeks now, everything requiring just a bit more than it used to, every morning a small negotiation between intention and reluctance. I have four more weeks. Four more weeks of slow dissolution and careful smiling."
+    },
+    {
+      "id": 30,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "Theo hadn't told anyone about the retirement email from Dr. Faulkner. He didn't know who he'd tell it to, or what he'd want them to say. He carried it around like a stone in his chest — not sharp, just heavy. Dr. Faulkner had been the one person who'd told him his creative work was worth pursuing at a point when Theo had nearly stopped pursuing it. The idea that Faulkner had simply left the building one day without acknowledgment felt like a small grief he couldn't quite schedule properly. He moved through the following days at three-quarter speed. He answered emails slowly. He cooked simple food. He watched television without particular investment. He wasn't sad, exactly — or he was sad in such a diffuse way it was indistinguishable from just being slow. He wrote Dr. Faulkner's name on a card and then didn't mail it and put it in a drawer instead."
+    },
+    {
+      "id": 31,
+      "topic": "An employee is transferred to a different department",
+      "narration": "first-person",
+      "text": "The worst part of being transferred isn't the new people or the new work — it's the new pace. In operations, we ran fast. Everything had urgency. I thrived on that. Here in policy development, everything is deliberate and slow and I am somehow managing to feel even slower. The work requires patience and careful language and close reading of documents that are very long and very dense. I read them and I think about them and I draft responses to them at the pace of a man walking uphill. My new manager Eleanora seems to regard this pace as normal — she herself moves through the day with a kind of even-handed thoroughness that I cannot tell if I will ever match or just perpetually admire from behind. I have been here six weeks. I have produced several memos of moderate quality. I go home and find I have nothing left."
+    },
+    {
+      "id": 32,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "third-person",
+      "text": "Odalys sat with her laptop open for almost an hour, not quite able to click away from the listing. The house at 83 Pelham Avenue had four bedrooms and an eat-in kitchen and a backyard that, according to the listing, had 'plenty of room for a garden.' Odalys had spent fifteen summers in that yard. She knew where the ground was soft and where it was rocky. She knew about the drainage problem along the north fence, which the listing did not mention. She had not visited the house in twelve years. Looking at it now, from her apartment, in photographs, felt like looking through a window at a different self. She felt slow and woolly in a way she couldn't shake. She saved the listing and closed the laptop. She got up and stood in her kitchen for a while, not making anything, not moving toward anything, just standing there in the quiet middle of a long, heavy week."
+    },
+    {
+      "id": 33,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "My sous chef wants me to redesign the spring menu in response to the review. She's right. I know she's right. The review landed on weaknesses I've been privately aware of, and the logical response is to address them. I've been telling her 'soon' for two weeks. I stand at the prep station and I think about the new menu and I can feel the ideas, far back in my mind, but reaching them is like reaching something at the bottom of a very deep cold pool. I come up empty. I go back in. I get distracted by service, by ordering, by the hundred small decisions of running a kitchen. At the end of each night I sit in the empty restaurant and drink a glass of wine and tell myself tomorrow is when the new ideas start arriving. So far tomorrow has been a reliable disappointment."
+    },
+    {
+      "id": 34,
+      "topic": "An athlete is asked to switch positions",
+      "narration": "third-person",
+      "text": "After two weeks, Dominique had made measurable progress at center field — his range was improving, his reads were getting faster. But his body still felt like it was wearing someone else's instructions. He ran the right routes and got to the right spots, but the confidence that made him exceptional in left field hadn't transferred yet. It lived somewhere in him, untranslated. He came home from practice and moved through the apartment at reduced speed — showering slowly, eating slowly, sitting in front of the television without quite watching it. His girlfriend Alicia said he seemed elsewhere. He was elsewhere, but he couldn't locate the elsewhere precisely. He was in the lag between who he had been on the field and who he was supposed to become. He knew it would close. He was waiting for it to close. The waiting was its own kind of exhaustion."
+    },
+    {
+      "id": 35,
+      "topic": "Someone receives a package intended for the previous tenant",
+      "narration": "first-person",
+      "text": "Update: W. Svensson's package went to the post office today. It took three weeks, a firm conversation with myself, and writing 'POST OFFICE' in red on my to-do list and boxing it in twice. But it's done. The counter is clear. I drove past the post office every day for three weeks, including on days when I'd left the apartment specifically to go to the post office, and failed to stop each time. I don't fully understand what made today different from the other twenty days. I was ready, I suppose. Or the resistance had finally worn thin. This is how it works for me lately — not a sustained engagement with tasks but a slow erosion of the obstacle until one day it's gone and I slide through. I've been this way for months. I should probably talk to someone about it. I will. At some point. Soon."
+    },
+    {
+      "id": 36,
+      "topic": "Two siblings inherit their grandmother's house",
+      "narration": "third-person",
+      "text": "The estate lawyer had sent three follow-up emails. Claude had forwarded them to Vivian with 'thoughts?' and she had replied 'yes talking soon' and they had not talked. It had been two months since the reading of the will. The house was still empty, still accumulating carrying costs, still undecided. Both of them were aware that the indecision was costing them. Neither of them could accelerate. Vivian sometimes drove to the street and sat outside the house in her car, engine running, thinking about going in, and didn't go in. She could see through the front window that the light in the living room was the same as it had always been — afternoon sun crossing the carpet in the same angle. She watched the light move for a while. Then she drove home. She'd text Claude tonight, she told herself. She'd sent herself that same message seven times."
+    },
+    {
+      "id": 37,
+      "topic": "A student learns their thesis advisor is leaving the university",
+      "narration": "first-person",
+      "text": "I've been going through the motions of productivity — showing up to the library, opening my files, arranging my notes — without producing much of actual value. It's been three weeks since Professor Okafor announced his departure. Everything I write feels provisional and thin, like I'm waiting for his approval that won't come before my next steps. The strange thing is that I don't think my dependency on him was this strong before. Knowing he's going has made me realize how much of my confidence in the work was borrowed from his confidence in me. Now I'm down to my own reserves and I'm discovering they're lower than I thought. Chapter Five has fourteen pages and none of them are good. I delete things. I re-type the same sentences. I eat a sandwich. I stare at the screen. I am in motion, technically, but not going anywhere."
+    },
+    {
+      "id": 38,
+      "topic": "Someone finds a wallet containing a large sum of cash",
+      "narration": "third-person",
+      "text": "Kwame found the wallet on a Tuesday, tucked between the seats of the bus. He'd been having a sluggish month — nothing specifically wrong, just a heaviness that made everything require twice the effort. He picked up the wallet and looked at it. Cash, cards, a driver's license with a photo of a young woman named Sienna Park. He held it for three stops, past his own. He was aware he should do the right thing immediately. He was aware that the right thing was clear. But he sat with the wallet in his lap, watching the city go by, his brain moving slowly through what should have been a simple decision. At the last stop before the transit hub he got up and gave the wallet to the driver and asked them to turn it in. He got off and stood on the sidewalk and breathed the cold air and felt, at least for a moment, like he'd done something real."
+    },
+    {
+      "id": 39,
+      "topic": "An employee is asked to train their replacement",
+      "narration": "first-person",
+      "text": "I've started thinking of the training as something I'm doing for myself, not for Amara and not for the company. I'm teaching what I know to someone who'll use it, which means it won't disappear when I leave. I have to think about it this way or I can't make myself do it. The actual daily work of it is still slow and heavy — explaining things I do automatically requires me to deconstruct them, which takes a kind of careful attention that I'm not reliably able to access these days. I talk to Amara about the client communication process and I can see her taking it in, which is good. I feel something like satisfaction about that, at low volume. Everything is at low volume right now. Two more weeks. I'm moving toward the end of this at the speed I have available, which is not fast, but it's something."
+    },
+    {
+      "id": 40,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "Yuna finally sent the email to Dr. Bachmann three weeks after learning she'd retired. It had taken her that long to write something that felt honest but not accusatory. She'd typed and deleted versions on at least six occasions. The final email was short: she said she'd valued their work together, that she wished Dr. Bachmann well, and that she'd hoped for the chance to say goodbye in person. She hit send and sat at her desk and felt nothing sharp or particular — just the same low-level sluggishness she'd been carrying since the news. She hadn't expected Dr. Bachmann's departure to hit her this hard, but she also hadn't expected how much of her professional self-image had been built around Bachmann's faith in her. Without that scaffolding, she was moving more slowly, checking herself more, doing everything twice. She hoped it was temporary. She suspected it was. She waited."
+    },
+    {
+      "id": 41,
+      "topic": "An employee is transferred to a different department",
+      "narration": "first-person",
+      "text": "I've realized that the sluggishness of my new job is cumulative — each day builds on the effort of the day before, and by Friday I arrive depleted in a way that wasn't happening in my old role. In communications, I built momentum as the week went on. Here in regulatory affairs, I spend each day climbing the same hill and arriving at the top in roughly the same exhausted state. My colleague Bertrand seems fine. He arrived in this department the same month I did and he has adapted more quickly. I watch him work with the quiet resentment you have toward people who make hard things look ordinary. I don't say anything. I try to match his pace. I manage about eighty percent of it on good days and sixty on bad ones. Today was a sixty-percent day. Tomorrow I'll try for seventy."
+    },
+    {
+      "id": 42,
+      "topic": "A person finds their childhood home listed for sale online",
+      "narration": "third-person",
+      "text": "Wesley had been feeling heavy for weeks before he found the listing — the kind of heaviness that doesn't have a clear cause, that just settles in and makes everything harder to start. Finding his childhood home for sale didn't cause it, but it gave the heaviness a shape. He remembered the house at 4 Fenwick Court as the most specific thing he'd ever left behind: the screen door that stuck, the attic smell, the view from the back bedroom window onto the electrical tower field. The listing showed none of that. It showed neutral furniture and fresh paint and the deliberate blankness of real estate photography. Wesley bookmarked it and then didn't look at it again for several days. He meant to tell his mother. He wasn't sure why he hadn't. He was moving slowly through everything right now, intentions sitting two steps ahead of his actions, unreachable."
+    },
+    {
+      "id": 43,
+      "topic": "A chef receives a harsh review from a food critic",
+      "narration": "first-person",
+      "text": "I finally called Chef Mirembe, who's been in the industry longer than I have and who I trust. I told her about Holloway's review — 'derivative,' 'technically sound but spiritually absent' — and waited for her to say something useful. She said: 'You're cooking from your head right now. You need to cook from something else for a while.' I thought about that on the drive home. I've been thinking about it for three days. I understand it. But understanding something at a conceptual level and being able to act on it feel like very different countries right now. I've been standing in the kitchen cooking from my head because it's the only engine running. The other one — whatever cooks from something else — has been idling too low to use. I'm waiting for it to warm up. I've been waiting for it to warm up for a long time."
+    },
+    {
+      "id": 44,
+      "topic": "An athlete is asked to switch positions",
+      "narration": "third-person",
+      "text": "By the third week, Yemi's numbers at wide receiver were technically acceptable. She was running her routes cleanly, catching at a respectable percentage. On paper, the transition was working. Internally, she felt like she was speaking her sport in a second language — grammatically correct but without fluency. She watched film at night and could identify what she should have done faster, cut more sharply. The knowledge was there. The reflex hadn't arrived. She'd been slow in all parts of her life: slow to return texts, slow to finish meals, slow to start her morning. Coach Benson had said the muscle memory would catch up to the mental understanding within a month. Yemi was counting the days, aware that counting days was itself a symptom of the impatience she was trying to manage. She ran her routes again the next morning, in the empty stadium, trying to feel something like natural."
+    },
+    {
+      "id": 45,
+      "topic": "Someone receives a package intended for the previous tenant",
+      "narration": "first-person",
+      "text": "My neighbor Hector from 3B knocked on my door to ask if I'd received a package that might be his — he said he'd been expecting something for weeks. I thought immediately of W. Svensson's package. I'd returned it by now, or so I thought. But when I went to look, the package on my counter was addressed to an H. Matias, not W. Svensson. There were two packages. Two undelivered packages. I'd been unaware of the second one for so long it had become part of the landscape. I gave Hector his package. He was pleased. I found W. Svensson's package behind the coffee maker, still waiting. I picked it up and held it for a moment. This is my life right now, I thought. Things accumulating. Intentions not moving. I put on my shoes. I went to the post office. Finally, finally."
+    },
+    {
+      "id": 46,
+      "topic": "Two siblings inherit their grandmother's house",
+      "narration": "third-person",
+      "text": "Ethan finally drove out to the house alone on a Saturday afternoon, without telling his brother Lars. He didn't know what he was going to do there — he had no key, had made no arrangements. He sat in the driveway and looked at the front of the house. The tulips his grandmother planted were still coming up along the walkway, apparently self-sufficient, apparently unaware that the person who planted them was gone. Ethan sat in the car for a long time. He'd been sluggish for weeks in a way he couldn't entirely explain. He thought it was grief but it moved differently than grief had before — not in waves but in a kind of constant low-grade resistance to everything. He took a photo of the tulips and sent it to Lars with no message. Lars replied with a single heart. They still hadn't decided anything about the house. But at least this was something."
+    },
+    {
+      "id": 47,
+      "topic": "A student learns their thesis advisor is leaving the university",
+      "narration": "first-person",
+      "text": "I met with Professor Nakashima today as a potential replacement advisor. She asked smart questions about my project and I answered them clearly, I think — I've rehearsed the pitch enough times. But afterward I sat in the hallway outside her office and felt completely hollow. The conversation had cost me more than it should have. I drove home in a kind of low-level haze and made toast and sat at my desk and opened my chapter files and couldn't do a single productive thing. My brain had used its remaining fuel on the performance of being okay, and now there was nothing left for the actual work. I went to bed at eight-thirty. I set three alarms for the morning. I lay in the dark and told myself this slowness was temporary, that it was a response to disruption, that the disruption would pass. I believe this. I'm just not moving at the pace of someone who believes it."
+    },
+    {
+      "id": 48,
+      "topic": "Someone finds a wallet containing a large sum of cash",
+      "narration": "third-person",
+      "text": "It had been a low-energy week for Bea, the kind of week where she moved through the hours doing what was necessary and nothing more. She found the wallet in the park while she was doing her slow loop walk — her walk she took when she needed to be moving without the pressure of going anywhere. The wallet had over eight hundred dollars and a name: Tobias Mercer. She carried it home. She looked up Tobias Mercer online and found a profile that suggested he lived nearby. She drafted a message to send him. She sent it. He replied within ten minutes: 'Oh god, thank you. I've been looking everywhere.' He came to her door that evening looking genuinely relieved and left her a thank-you card the next morning. Bea pinned the card to her refrigerator. It was the most decisive thing she'd done all week, and it had taken her most of the day to do it."
+    },
+    {
+      "id": 49,
+      "topic": "An employee is asked to train their replacement",
+      "narration": "first-person",
+      "text": "On my last official training day with Danielle, we did a full walkthrough of the quarterly reporting process — start to finish, every step, exactly the way I've been doing it for nine years. Danielle took pages of notes and asked clear, thoughtful questions and at the end said it all made sense. I nodded and said I was glad. I meant it, I think. I felt something move through me — not pride, not bitterness, maybe just the specific feeling of something completing. I've been moving slowly for so long, through all of this, that feeling the end of it was almost startling. I packed my desk items into a box in the afternoon, slowly, deliberately. I took the long route to the parking lot. I held the box and thought about nine years of pace and effort and competence. Then I put the box in my trunk and drove home through the quiet city."
+    },
+    {
+      "id": 50,
+      "topic": "A person discovers their mentor has retired without saying goodbye",
+      "narration": "third-person",
+      "text": "Six weeks after getting the news, Priya received a postcard from Dr. Mehta — postmarked from Mysore, with a simple note: 'You never needed me as much as you thought you did. Go well.' Priya read the postcard at her mailbox and stood there for a minute in the afternoon sun. She felt the sluggishness of the past weeks lift a few degrees — not entirely, not all at once, but perceptibly. As if something that had been sitting on her chest had shifted its weight slightly. She went inside and put the postcard on her desk where she could see it. She made tea. She sat down at her computer. She opened the chapter she'd been avoiding for three weeks and read the last paragraph she'd written. Then she wrote the next one. It was slow going. But it was going."
+    }
+  ]
+}
